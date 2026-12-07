@@ -3,2007 +3,2571 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tech Kids 2026-2027 | Libro Web Demo Interactivo — El Profe Carlos</title>
-  <meta name="description" content="Libro Web Demo Interactivo del Ecosistema EdTech Tech Kids 2026-2027: Trayectos de Robótica Educativa con Micro:bit y Arduino UNO para instituciones educativas.">
-  <meta name="author" content="Carlos William Simancas Alies — El Profe Carlos">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://elprofecarlos13.github.io/webelprofecarlos/techkids/">
-
-  <!-- Open Graph / Vista Previa WhatsApp para Directivos -->
-  <meta property="og:locale" content="es_CO">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Tech Kids 2026-2027 | Libro Web Demo para Directivos">
-  <meta property="og:description" content="Explora los trayectos de Micro:bit y Arduino UNO con metodología gamificada de 6 pasos y arquitectura offline-first.">
-  <meta property="og:url" content="https://elprofecarlos13.github.io/webelprofecarlos/techkids/">
-  <meta property="og:image" content="https://elprofecarlos13.github.io/webelprofecarlos/logo.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <title>Tech Kids 2026–2027 | Libro Web Interactivo — El Profe Carlos</title>
+  <meta name="description" content="Libro Web Interactivo Demo de Tech Kids 2026-2027: Robótica, Programación e IA con Micro:bit y Arduino UNO por El Profe Carlos y Kuarzo Colombia.">
+  <meta name="author" content="Carlos Simancas Alies — El Profe Carlos">
+  <meta name="theme-color" content="#071A40">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Tech Kids">
+  <link id="pwa-manifest" rel="manifest" href="">
+  <link id="pwa-icon" rel="icon" type="image/svg+xml" href="">
+  <link id="pwa-apple-icon" rel="apple-touch-icon" href="">
   <style>
-/* ==========================================================================
-   TECH KIDS 2026-2027 — LIBRO WEB DEMO INTERACTIVO
-   Estilo Editorial Institucional · Creado por El Profe Carlos
-   ========================================================================== */
-
-:root {
-  --navy-900: #0F2342;
-  --navy-800: #1B365D;
-  --blue-600: #1E6FC7;
-  --blue-100: #E8F1FC;
-  --orange-600: #FF6B1A;
-  --orange-700: #E05509;
-  --orange-100: #FFF1E8;
-  --emerald-600: #0F766E;
-  --emerald-100: #CCFBF1;
-  --bg-page: #F4F7FB;
-  --bg-card: #FFFFFF;
-  --text-main: #1E293B;
-  --text-muted: #475569;
-  --border-light: #DCE4F0;
-  --shadow-sm: 0 4px 12px rgba(15, 35, 66, 0.06);
-  --shadow-md: 0 12px 28px rgba(15, 35, 66, 0.10);
-  --radius-md: 14px;
-  --radius-lg: 20px;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background-color: var(--bg-page);
-  color: var(--text-main);
-  line-height: 1.65;
-  padding-bottom: 4.5rem;
-}
-
-/* -------------------- TOP BAR & BRANDING -------------------- */
-.topbar {
-  background: var(--bg-card);
-  border-bottom: 3px solid var(--navy-800);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: var(--shadow-sm);
-}
-
-.topbar-inner {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0.75rem 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.brand-techkids {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.topbar-meta {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-}
-
-.badge-demo {
-  background: var(--orange-100);
-  color: var(--orange-700);
-  border: 1px solid rgba(255, 107, 26, 0.35);
-  font-size: 0.8rem;
-  font-weight: 800;
-  padding: 0.35rem 0.85rem;
-  border-radius: 999px;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-}
-
-.btn-back-portfolio {
-  text-decoration: none;
-  color: var(--navy-800);
-  font-weight: 700;
-  font-size: 0.88rem;
-  padding: 0.4rem 0.9rem;
-  border: 1.5px solid var(--border-light);
-  border-radius: 8px;
-  transition: all 0.2s ease;
-}
-
-.btn-back-portfolio:hover {
-  border-color: var(--blue-600);
-  background: var(--blue-100);
-}
-
-/* -------------------- HERO EDITORIAL -------------------- */
-.hero-editorial {
-  background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 65%, #234982 100%);
-  color: #FFFFFF;
-  padding: 2.75rem 1.5rem 3.25rem;
-  border-bottom: 4px solid var(--orange-600);
-}
-
-.hero-container {
-  max-width: 1180px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1.45fr 0.85fr;
-  gap: 2rem;
-  align-items: center;
-}
-
-.hero-kicker {
-  display: inline-block;
-  background: rgba(255, 255, 255, 0.12);
-  color: #93C5FD;
-  font-size: 0.82rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  padding: 0.3rem 0.85rem;
-  border-radius: 6px;
-  margin-bottom: 0.85rem;
-}
-
-.hero-editorial h1 {
-  font-family: 'Orbitron', 'Segoe UI', sans-serif;
-  font-size: clamp(1.65rem, 3.2vw, 2.45rem);
-  line-height: 1.22;
-  margin-bottom: 0.85rem;
-}
-
-.hero-editorial h1 span {
-  color: var(--orange-600);
-}
-
-.hero-desc {
-  color: #E2E8F0;
-  font-size: 1.03rem;
-  max-width: 680px;
-}
-
-.hero-summary-card {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: var(--radius-md);
-  padding: 1.25rem 1.4rem;
-  backdrop-filter: blur(4px);
-}
-
-.hero-summary-card h2 {
-  font-size: 0.92rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: #FDBA74;
-  margin-bottom: 0.65rem;
-}
-
-.hero-summary-list {
-  list-style: none;
-  font-size: 0.9rem;
-  color: #F8FAFC;
-}
-
-.hero-summary-list li {
-  margin-bottom: 0.45rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-/* -------------------- MAIN WORKSPACE -------------------- */
-.main-container {
-  max-width: 1180px;
-  margin: -1.6rem auto 0;
-  padding: 0 1.5rem;
-}
-
-/* Selector de Caminos (Tabs Principales) */
-.path-selector {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  margin-bottom: 1.75rem;
-}
-
-.path-btn {
-  background: var(--bg-card);
-  border: 2px solid var(--border-light);
-  border-radius: var(--radius-md);
-  padding: 1.15rem 1.35rem;
-  text-align: left;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  box-shadow: var(--shadow-sm);
-  transition: all 0.22s ease;
-}
-
-.path-btn:hover {
-  border-color: var(--blue-600);
-  transform: translateY(-2px);
-}
-
-.path-btn.active {
-  border-color: var(--orange-600);
-  background: #FFFFFF;
-  box-shadow: var(--shadow-md);
-  position: relative;
-}
-
-.path-btn.active::after {
-  content: "ACTIVO";
-  position: absolute;
-  top: 0.75rem;
-  right: 0.9rem;
-  background: var(--orange-600);
-  color: #FFFFFF;
-  font-size: 0.68rem;
-  font-weight: 800;
-  padding: 0.18rem 0.55rem;
-  border-radius: 999px;
-  letter-spacing: 0.05em;
-}
-
-.path-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: var(--blue-100);
-  color: var(--navy-800);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.55rem;
-  flex-shrink: 0;
-}
-
-.path-btn.active .path-icon {
-  background: var(--orange-100);
-  color: var(--orange-600);
-}
-
-.path-info h3 {
-  font-family: 'Orbitron', 'Segoe UI', sans-serif;
-  font-size: 1.02rem;
-  color: var(--navy-800);
-  margin-bottom: 0.15rem;
-}
-
-.path-info p {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
-
-/* Selector de Semanas (Semana 1, Semana 2, Semana 3 Bloqueada) */
-.week-bar {
-  background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-md);
-  padding: 1rem 1.25rem;
-  margin-bottom: 1.75rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-  box-shadow: var(--shadow-sm);
-}
-
-.week-tabs {
-  display: flex;
-  gap: 0.65rem;
-  flex-wrap: wrap;
-}
-
-.week-tab {
-  border: 1.5px solid var(--border-light);
-  background: var(--bg-page);
-  color: var(--text-main);
-  font-family: inherit;
-  font-weight: 800;
-  font-size: 0.9rem;
-  padding: 0.55rem 1.1rem;
-  border-radius: 10px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  transition: all 0.2s ease;
-}
-
-.week-tab:hover {
-  border-color: var(--blue-600);
-}
-
-.week-tab.active {
-  background: var(--navy-800);
-  border-color: var(--navy-800);
-  color: #FFFFFF;
-}
-
-.week-tab.locked {
-  background: #F1F5F9;
-  color: #64748B;
-  border-style: dashed;
-}
-
-.week-tab.locked:hover {
-  border-color: var(--orange-600);
-  color: var(--orange-700);
-  background: var(--orange-100);
-}
-
-.progress-pill {
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: var(--emerald-600);
-  background: var(--emerald-100);
-  padding: 0.4rem 0.9rem;
-  border-radius: 999px;
-}
-
-/* -------------------- TARJETA PRINCIPAL DE LA SEMANA -------------------- */
-.lesson-shell {
-  background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-  overflow: hidden;
-}
-
-.lesson-header {
-  background: linear-gradient(90deg, #F8FAFC 0%, #EEF4FC 100%);
-  border-bottom: 1px solid var(--border-light);
-  padding: 1.65rem 2rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 1.25rem;
-  flex-wrap: wrap;
-}
-
-.lesson-tag {
-  display: inline-block;
-  background: var(--navy-800);
-  color: #FFFFFF;
-  font-size: 0.76rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  padding: 0.25rem 0.7rem;
-  border-radius: 6px;
-  margin-bottom: 0.5rem;
-}
-
-.lesson-header h2 {
-  font-family: 'Orbitron', 'Segoe UI', sans-serif;
-  font-size: clamp(1.25rem, 2.3vw, 1.65rem);
-  color: var(--navy-900);
-  margin-bottom: 0.35rem;
-}
-
-.lesson-objective {
-  font-size: 0.96rem;
-  color: var(--text-muted);
-  max-width: 780px;
-}
-
-.view-mode-toggle {
-  display: flex;
-  gap: 0.45rem;
-  background: #FFFFFF;
-  padding: 0.3rem;
-  border-radius: 10px;
-  border: 1px solid var(--border-light);
-}
-
-.mode-btn {
-  border: none;
-  background: transparent;
-  font-family: inherit;
-  font-size: 0.82rem;
-  font-weight: 800;
-  color: var(--text-muted);
-  padding: 0.4rem 0.75rem;
-  border-radius: 7px;
-  cursor: pointer;
-}
-
-.mode-btn.active {
-  background: var(--blue-600);
-  color: #FFFFFF;
-}
-
-/* Barra de los 6 Pasos Gamificados */
-.steps-nav {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  background: #F8FAFC;
-  border-bottom: 1px solid var(--border-light);
-}
-
-.step-nav-btn {
-  border: none;
-  border-right: 1px solid var(--border-light);
-  border-bottom: 3px solid transparent;
-  background: transparent;
-  padding: 0.85rem 0.65rem;
-  font-family: inherit;
-  cursor: pointer;
-  text-align: center;
-  transition: all 0.2s ease;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.25rem;
-}
-
-.step-nav-btn:last-child {
-  border-right: none;
-}
-
-.step-nav-btn:hover {
-  background: #EFF6FF;
-}
-
-.step-nav-btn.active {
-  background: #FFFFFF;
-  border-bottom-color: var(--orange-600);
-}
-
-.step-num {
-  font-size: 0.72rem;
-  font-weight: 800;
-  color: var(--blue-600);
-  text-transform: uppercase;
-}
-
-.step-nav-btn.active .step-num {
-  color: var(--orange-600);
-}
-
-.step-label {
-  font-size: 0.82rem;
-  font-weight: 800;
-  color: var(--navy-800);
-}
-
-/* Contenido de los 6 Pasos */
-.steps-body {
-  padding: 2rem;
-}
-
-.step-panel {
-  display: none;
-  animation: fadeIn 0.25s ease;
-}
-
-.step-panel.active,
-.steps-body.show-all .step-panel {
-  display: block;
-}
-
-.steps-body.show-all .step-panel {
-  margin-bottom: 2.25rem;
-  padding-bottom: 2rem;
-  border-bottom: 2px dashed var(--border-light);
-}
-
-.steps-body.show-all .step-panel:last-child {
-  margin-bottom: 0;
-  padding-bottom: 0;
-  border-bottom: none;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.step-header-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.15rem;
-  flex-wrap: wrap;
-}
-
-.step-title {
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--navy-800);
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-
-.step-badge-pill {
-  background: var(--blue-100);
-  color: var(--blue-600);
-  font-size: 0.76rem;
-  font-weight: 800;
-  padding: 0.25rem 0.7rem;
-  border-radius: 999px;
-}
-
-.btn-complete-step {
-  border: 1.5px solid var(--emerald-600);
-  background: #FFFFFF;
-  color: var(--emerald-600);
-  font-family: inherit;
-  font-weight: 800;
-  font-size: 0.82rem;
-  padding: 0.4rem 0.85rem;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.btn-complete-step.done {
-  background: var(--emerald-600);
-  color: #FFFFFF;
-}
-
-.content-box {
-  background: #F8FAFC;
-  border-left: 4px solid var(--blue-600);
-  border-radius: 0 12px 12px 0;
-  padding: 1.25rem 1.5rem;
-  margin-bottom: 1.25rem;
-  font-size: 1rem;
-}
-
-.content-box.unplugged {
-  background: #FFFBEB;
-  border-left-color: #D97706;
-}
-
-.content-box.reflection {
-  background: #F0FDF4;
-  border-left-color: var(--emerald-600);
-}
-
-.content-box h4 {
-  color: var(--navy-800);
-  margin-bottom: 0.5rem;
-  font-size: 1.05rem;
-}
-
-.content-box p + p {
-  margin-top: 0.75rem;
-}
-
-.content-box ul,
-.content-box ol {
-  margin: 0.65rem 0 0.65rem 1.35rem;
-}
-
-.content-box li {
-  margin-bottom: 0.4rem;
-}
-
-/* Tabla Unplugged */
-.editorial-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 1rem 0;
-  background: #FFFFFF;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid var(--border-light);
-}
-
-.editorial-table th {
-  background: var(--navy-800);
-  color: #FFFFFF;
-  text-align: left;
-  padding: 0.65rem 0.9rem;
-  font-size: 0.88rem;
-}
-
-.editorial-table td {
-  padding: 0.65rem 0.9rem;
-  border-bottom: 1px solid var(--border-light);
-  font-size: 0.9rem;
-}
-
-/* Quiz Interactivo (Paso 3) */
-.quiz-item {
-  background: #FFFFFF;
-  border: 1.5px solid var(--border-light);
-  border-radius: 12px;
-  padding: 1.1rem 1.25rem;
-  margin-bottom: 1rem;
-}
-
-.quiz-question {
-  font-weight: 800;
-  color: var(--navy-900);
-  margin-bottom: 0.75rem;
-}
-
-.quiz-options {
-  display: grid;
-  gap: 0.5rem;
-}
-
-.quiz-opt-btn {
-  text-align: left;
-  background: #F8FAFC;
-  border: 1.5px solid var(--border-light);
-  border-radius: 8px;
-  padding: 0.6rem 0.9rem;
-  font-family: inherit;
-  font-size: 0.92rem;
-  font-weight: 600;
-  color: var(--text-main);
-  cursor: pointer;
-  transition: all 0.18s ease;
-}
-
-.quiz-opt-btn:hover {
-  border-color: var(--blue-600);
-  background: var(--blue-100);
-}
-
-.quiz-opt-btn.correct {
-  background: #DCFCE7;
-  border-color: #16A34A;
-  color: #14532D;
-  font-weight: 800;
-}
-
-.quiz-opt-btn.wrong {
-  background: #FEE2E2;
-  border-color: #DC2626;
-  color: #7F1D1D;
-}
-
-.quiz-feedback {
-  margin-top: 0.55rem;
-  font-size: 0.86rem;
-  font-weight: 700;
-}
-
-/* Bloque de Código C++ y MakeCode (Paso 5) */
-.materials-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0.75rem 0 1.15rem;
-}
-
-.mat-chip {
-  background: var(--blue-100);
-  color: var(--navy-800);
-  font-size: 0.82rem;
-  font-weight: 700;
-  padding: 0.3rem 0.75rem;
-  border-radius: 999px;
-}
-
-.code-card {
-  background: #0F172A;
-  color: #E2E8F0;
-  border-radius: 12px;
-  overflow: hidden;
-  margin-top: 1rem;
-  border: 1px solid #334155;
-}
-
-.code-header {
-  background: #1E293B;
-  padding: 0.6rem 1rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: #93C5FD;
-}
-
-.btn-copy-code {
-  background: var(--orange-600);
-  color: #FFFFFF;
-  border: none;
-  border-radius: 6px;
-  padding: 0.32rem 0.75rem;
-  font-family: inherit;
-  font-size: 0.8rem;
-  font-weight: 800;
-  cursor: pointer;
-  transition: background 0.2s ease;
-}
-
-.btn-copy-code:hover {
-  background: var(--orange-700);
-}
-
-.code-card pre {
-  padding: 1.1rem 1.25rem;
-  overflow-x: auto;
-  font-family: 'Consolas', 'Fira Code', monospace;
-  font-size: 0.88rem;
-  line-height: 1.55;
-}
-
-.makecode-blocks {
-  display: grid;
-  gap: 0.5rem;
-  margin-top: 0.85rem;
-}
-
-.mc-block {
-  padding: 0.65rem 1rem;
-  border-radius: 8px;
-  font-weight: 800;
-  font-size: 0.9rem;
-  color: #FFFFFF;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-.mc-forever { background: #1E6FC7; }
-.mc-input   { background: #D946EF; }
-.mc-var     { background: #DC2626; }
-.mc-math    { background: #7C3AED; }
-.mc-basic   { background: #0284C7; indent: 1rem; margin-left: 1.25rem; }
-
-/* Navegación Inferior Paso Anterior / Siguiente */
-.step-footer-nav {
-  margin-top: 1.75rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border-light);
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.btn-nav-step {
-  background: var(--bg-page);
-  border: 1.5px solid var(--border-light);
-  color: var(--navy-800);
-  font-family: inherit;
-  font-weight: 800;
-  font-size: 0.9rem;
-  padding: 0.6rem 1.2rem;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.btn-nav-step:hover:not(:disabled) {
-  border-color: var(--navy-800);
-  background: var(--blue-100);
-}
-
-.btn-nav-step.primary {
-  background: var(--navy-800);
-  border-color: var(--navy-800);
-  color: #FFFFFF;
-}
-
-.btn-nav-step.primary:hover:not(:disabled) {
-  background: var(--blue-600);
-}
-
-.btn-nav-step:disabled {
-  opacity: 0.45;
-  cursor: not-allowed;
-}
-
-/* -------------------- PANTALLA SEMANA 3 BLOQUEADA (LICENCIA B2B) -------------------- */
-.locked-screen {
-  padding: 3rem 2rem;
-  text-align: center;
-  background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
-}
-
-.lock-circle {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background: var(--orange-100);
-  color: var(--orange-600);
-  font-size: 2rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 1.15rem;
-  border: 2px solid rgba(255, 107, 26, 0.35);
-}
-
-.locked-screen h3 {
-  font-family: 'Orbitron', 'Segoe UI', sans-serif;
-  font-size: 1.45rem;
-  color: var(--navy-900);
-  margin-bottom: 0.55rem;
-}
-
-.locked-preview-box {
-  max-width: 680px;
-  margin: 1.35rem auto;
-  background: #FFFFFF;
-  border: 1.5px solid var(--border-light);
-  border-radius: 14px;
-  padding: 1.35rem 1.5rem;
-  text-align: left;
-  box-shadow: var(--shadow-sm);
-}
-
-.locked-preview-box h4 {
-  color: var(--blue-600);
-  font-size: 0.88rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin-bottom: 0.35rem;
-}
-
-.locked-benefits {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.65rem;
-  margin-top: 1rem;
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--navy-800);
-}
-
-.cta-whatsapp-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  background: var(--orange-600);
-  color: #FFFFFF;
-  text-decoration: none;
-  font-weight: 800;
-  font-size: 1rem;
-  padding: 0.85rem 1.65rem;
-  border-radius: 12px;
-  margin-top: 0.75rem;
-  box-shadow: 0 8px 20px rgba(255, 107, 26, 0.28);
-  transition: transform 0.2s ease, background 0.2s ease;
-}
-
-.cta-whatsapp-btn:hover {
-  background: var(--orange-700);
-  transform: translateY(-2px);
-}
-
-/* -------------------- SELLO INFERIOR DERECHA EL PROFE CARLOS -------------------- */
-.floating-author-badge {
-  position: fixed;
-  right: 16px;
-  bottom: 16px;
-  z-index: 95;
-  background: rgba(255, 255, 255, 0.96);
-  border: 1.5px solid var(--border-light);
-  border-radius: 12px;
-  padding: 0.35rem 0.65rem;
-  box-shadow: 0 8px 24px rgba(15, 35, 66, 0.14);
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-  transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.floating-author-badge:hover {
-  transform: translateY(-2px);
-  border-color: var(--orange-600);
-}
-
-/* -------------------- FOOTER INSTITUCIONAL -------------------- */
-.site-footer {
-  max-width: 1180px;
-  margin: 3rem auto 0;
-  padding: 0 1.5rem;
-}
-
-.footer-card {
-  background: var(--navy-900);
-  color: #E2E8F0;
-  border-radius: var(--radius-lg);
-  padding: 2.25rem 2rem;
-  border-top: 4px solid var(--orange-600);
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 2rem;
-  align-items: center;
-}
-
-.footer-brand-row {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 0.85rem;
-}
-
-.footer-logo-pill {
-  background: #FFFFFF;
-  padding: 0.35rem 0.65rem;
-  border-radius: 10px;
-  display: inline-flex;
-}
-
-.footer-title {
-  font-family: 'Orbitron', 'Segoe UI', sans-serif;
-  font-size: 1.05rem;
-  color: #FFFFFF;
-}
-
-.footer-sub {
-  font-size: 0.9rem;
-  color: #94A3B8;
-  margin-bottom: 0.85rem;
-}
-
-.footer-contact-list {
-  list-style: none;
-  display: grid;
-  gap: 0.5rem;
-  font-size: 0.92rem;
-}
-
-.footer-contact-list a {
-  color: #93C5FD;
-  text-decoration: none;
-  font-weight: 700;
-}
-
-.footer-contact-list a:hover {
-  color: #FDBA74;
-  text-decoration: underline;
-}
-
-.footer-socials {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  margin-top: 1rem;
-}
-
-.social-pill {
-  background: rgba(255, 255, 255, 0.1);
-  color: #FFFFFF;
-  text-decoration: none;
-  font-size: 0.82rem;
-  font-weight: 700;
-  padding: 0.38rem 0.8rem;
-  border-radius: 8px;
-  transition: background 0.2s ease;
-}
-
-.social-pill:hover {
-  background: var(--orange-600);
-}
-
-.footer-bottom-bar {
-  text-align: center;
-  margin-top: 1.25rem;
-  font-size: 0.84rem;
-  color: var(--text-muted);
-}
-
-/* -------------------- RESPONSIVE -------------------- */
-@media (max-width: 920px) {
-  .hero-container,
-  .footer-card {
-    grid-template-columns: 1fr;
-  }
-  .steps-nav {
-    grid-template-columns: repeat(3, 1fr);
-  }
-  .step-nav-btn {
-    border-bottom: 1px solid var(--border-light);
-  }
-}
-
-@media (max-width: 640px) {
-  .path-selector,
-  .locked-benefits {
-    grid-template-columns: 1fr;
-  }
-  .steps-nav {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .steps-body,
-  .lesson-header {
-    padding: 1.35rem 1.15rem;
-  }
-  .floating-author-badge {
-    right: 10px;
-    bottom: 10px;
-    transform: scale(0.88);
-    transform-origin: bottom right;
-  }
-}
-
-</style>
+    :root {
+      --tk-navy: #071A40;
+      --tk-blue: #0D2B6B;
+      --tk-blue-mid: #164099;
+      --tk-cyan: #00E5FF;
+      --tk-gold: #FFD60A;
+      --tk-orange: #FF8500;
+      --tk-orange-dark: #CC5E00;
+      --tk-emerald: #10B981;
+      --bg-page: #F1F5F9;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --border-card: #CBD5E1;
+      --shadow-book: 0 22px 50px rgba(7, 26, 64, 0.18);
+      --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --font-display: 'Trebuchet MS', 'Segoe UI', 'Arial Rounded MT Bold', system-ui, sans-serif;
+      --font-tech: 'Consolas', 'Courier New', ui-monospace, monospace;
+      --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html.dark {
+      --bg-page: #040E24;
+      --bg-card: #071A40;
+      --bg-soft: #0D2B6B;
+      --text-main: #F8FAFC;
+      --text-muted: #CBD5E1;
+      --border-card: rgba(0, 229, 255, 0.28);
+      --shadow-book: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      line-height: 1.55;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Canvas PCB de fondo */
+    #pcb-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Cabecera Sticky */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 26, 64, 0.96);
+      color: #FFFFFF;
+      border-bottom: 2px solid rgba(0, 229, 255, 0.45);
+      box-shadow: 0 6px 20px rgba(4, 14, 36, 0.35);
+      backdrop-filter: blur(8px);
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0.55rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .brand-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: transparent;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+      text-align: left;
+      min-height: 44px;
+    }
+
+    .brand-logo-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      padding: 2px;
+      box-shadow: 0 0 0 2px var(--tk-cyan);
+      overflow: hidden;
+      flex-shrink: 0;
+      transition: transform 0.3s var(--spring);
+    }
+
+    .brand-btn:hover .brand-logo-wrap {
+      transform: scale(1.1) rotate(6deg);
+    }
+
+    .brand-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .brand-title {
+      font-family: var(--font-tech);
+      font-weight: 900;
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      letter-spacing: 0.05em;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .brand-title .t-gold { color: var(--tk-gold); }
+    .brand-title .t-orange { color: var(--tk-orange); }
+    .brand-badge {
+      font-size: 0.65rem;
+      background: rgba(0, 229, 255, 0.18);
+      color: var(--tk-cyan);
+      border: 1px solid rgba(0, 229, 255, 0.4);
+      padding: 0.12rem 0.45rem;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: #BAE6FD;
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .brand-sub { display: block; }
+    }
+
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .ctrl-btn {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      background: var(--tk-blue);
+      border: 1.5px solid rgba(0, 229, 255, 0.38);
+      color: #FFFFFF;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      cursor: pointer;
+      transition: transform 0.22s var(--spring), background-color 0.2s ease;
+    }
+
+    .ctrl-btn:hover {
+      background: var(--tk-blue-mid);
+      transform: translateY(-2px);
+    }
+
+    .ctrl-btn:active {
+      transform: translateY(1px);
+    }
+
+    .ctrl-btn .pill {
+      background: var(--tk-gold);
+      color: var(--tk-navy);
+      padding: 0.1rem 0.45rem;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.75rem;
+    }
+
+    .ctrl-label {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .ctrl-label { display: inline; }
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 5px;
+      background: #030A1A;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--tk-cyan), var(--tk-gold), var(--tk-orange));
+      transition: width 0.4s ease;
+    }
+
+    /* Contenedor Principal */
+    .main-wrap {
+      position: relative;
+      z-index: 10;
+      flex: 1;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: clamp(0.85rem, 2.5vw, 1.75rem) clamp(0.75rem, 2vw, 1.5rem);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    /* Marco de Libro Abierto en Escritorio (>= 1024px) */
+    .book-stage {
+      position: relative;
+      width: 100%;
+    }
+
+    @media (min-width: 1024px) {
+      .book-stage.spread-active {
+        background: linear-gradient(90deg, rgba(7,26,64,0.06) 0%, rgba(7,26,64,0.16) 50%, rgba(7,26,64,0.06) 100%);
+        padding: 0.65rem;
+        border-radius: 28px;
+        box-shadow: var(--shadow-book);
+      }
+      .book-stage.spread-active::after {
+        content: '';
+        position: absolute;
+        top: 14px;
+        bottom: 14px;
+        left: 50%;
+        width: 18px;
+        transform: translateX(-50%);
+        background: linear-gradient(90deg, transparent, rgba(4, 14, 36, 0.22), transparent);
+        pointer-events: none;
+        z-index: 5;
+        border-radius: 99px;
+      }
+    }
+
+    @keyframes pageTurnIn {
+      0% {
+        opacity: 0;
+        transform: translate3d(0, 12px, 0) scale(0.985);
+      }
+      100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
+    .page-sheet {
+      background: var(--bg-card);
+      border: 2px solid var(--border-card);
+      border-radius: 24px;
+      padding: clamp(1.1rem, 2.8vw, 2.2rem);
+      box-shadow: var(--shadow-book);
+      animation: pageTurnIn 0.38s var(--spring) forwards;
+      will-change: transform, opacity;
+    }
+
+    /* Portada Oficial (Página 1) */
+    .cover-sheet {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 28%, #133B8A 0%, #0A2259 48%, #051230 100%);
+      color: #FFFFFF;
+      border: 3px solid rgba(0, 229, 255, 0.55);
+      border-radius: 26px;
+      padding: clamp(1.15rem, 3vw, 2.4rem);
+      box-shadow: 0 24px 55px rgba(4, 14, 36, 0.45);
+      animation: pageTurnIn 0.42s var(--spring) forwards;
+    }
+
+    .cover-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .kicker-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 214, 10, 0.45);
+      color: var(--tk-gold);
+      font-family: var(--font-tech);
+      font-size: clamp(0.66rem, 1.5vw, 0.78rem);
+      font-weight: 700;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+
+    .edition-pill {
+      background: rgba(0, 229, 255, 0.18);
+      border: 1px solid rgba(0, 229, 255, 0.45);
+      color: var(--tk-cyan);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .cover-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin: clamp(1.1rem, 2.5vw, 1.8rem) 0;
+    }
+
+    @keyframes floatLogo {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(0, -8px, 0); }
+    }
+
+    .hero-emblem-btn {
+      position: relative;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: floatLogo 4.2s ease-in-out infinite;
+    }
+
+    .hero-emblem-circle {
+      width: clamp(190px, 34vw, 290px);
+      height: clamp(190px, 34vw, 290px);
+      border-radius: 50%;
+      background: #FFFFFF;
+      padding: 6px;
+      box-shadow: 0 0 0 4px var(--tk-cyan), 0 18px 45px rgba(0, 229, 255, 0.38);
+      overflow: hidden;
+      transition: transform 0.3s var(--spring);
+    }
+
+    .hero-emblem-btn:hover .hero-emblem-circle {
+      transform: scale(1.04) rotate(2deg);
+    }
+
+    .hero-emblem-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .tap-hint {
+      margin-top: 0.65rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--tk-cyan);
+      background: rgba(7, 26, 64, 0.85);
+      border: 1px solid rgba(0, 229, 255, 0.4);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .cover-h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 4.2vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-top: 0.9rem;
+    }
+
+    .cover-h1 span {
+      color: var(--tk-gold);
+    }
+
+    .cover-lead {
+      margin-top: 0.55rem;
+      font-size: clamp(0.88rem, 2vw, 1.1rem);
+      color: #E0F2FE;
+      max-width: 650px;
+    }
+
+    .cover-tracks {
+      margin-top: 1.35rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.85rem;
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .track-card {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.85rem 1rem;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid rgba(0, 229, 255, 0.45);
+      color: #FFFFFF;
+      text-align: left;
+      cursor: pointer;
+      min-height: 44px;
+      transition: transform 0.25s var(--spring), background-color 0.2s ease;
+    }
+
+    .track-card.orange {
+      border-color: rgba(255, 133, 0, 0.75);
+    }
+
+    .track-card:hover {
+      background: rgba(255, 255, 255, 0.18);
+      transform: translate3d(0, -4px, 0);
+    }
+
+    .track-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--tk-cyan), #3B82F6);
+      color: var(--tk-navy);
+      font-size: 1.45rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .track-card.orange .track-icon {
+      background: linear-gradient(135deg, var(--tk-gold), var(--tk-orange));
+    }
+
+    /* Botón Arcade 3D */
+    .btn-arcade {
+      margin-top: 1.45rem;
+      min-height: 52px;
+      padding: 0.85rem 1.85rem;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #FFE033 0%, #FF9E00 55%, #FF7700 100%);
+      color: var(--tk-navy);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1rem, 2.2vw, 1.2rem);
+      border: 3px solid #FFF3B0;
+      box-shadow: 0 6px 0 #B84A00, 0 12px 24px rgba(255, 133, 0, 0.35);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      cursor: pointer;
+      transition: transform 0.22s var(--spring), box-shadow 0.2s ease;
+    }
+
+    .btn-arcade:hover {
+      transform: translate3d(0, -4px, 0) scale(1.03);
+      box-shadow: 0 10px 0 #B84A00, 0 16px 28px rgba(255, 133, 0, 0.48);
+    }
+
+    .btn-arcade:active {
+      transform: translate3d(0, 3px, 0);
+      box-shadow: 0 2px 0 #B84A00;
+    }
+
+    /* Franja Inferior de la Portada con Logo Personal EL PROFE CARLOS */
+    .cover-bottom-brand {
+      margin-top: 1.5rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .author-badge-card {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--tk-navy);
+      padding: 0.6rem 1rem;
+      border-radius: 20px;
+      border: 2.5px solid var(--tk-cyan);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      transition: transform 0.28s var(--spring);
+    }
+
+    .author-badge-card:hover {
+      transform: translate3d(0, -4px, 0) scale(1.02);
+    }
+
+    /* Marco Circular Limpio y Prominente para el Logo Personal EL PROFE CARLOS */
+    .profe-circle-frame {
+      border-radius: 50%;
+      background: #FFFFFF;
+      padding: 2px;
+      overflow: hidden;
+      border: 2px solid #0284C7;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profe-circle-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .author-logo-box {
+      width: 84px;
+      height: 84px;
+    }
+
+    .author-role-tag {
+      display: inline-block;
+      background: var(--tk-blue);
+      color: #FFFFFF;
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15rem 0.5rem;
+      border-radius: 6px;
+    }
+
+    .author-name {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--tk-navy);
+      margin-top: 0.15rem;
+    }
+
+    .author-meta {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    .author-meta span {
+      color: var(--tk-orange-dark);
+    }
+
+    .author-city {
+      font-size: 0.7rem;
+      color: #64748B;
+    }
+
+    .cover-quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .quick-jump-pill {
+      min-height: 40px;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(0, 229, 255, 0.14);
+      border: 1.5px solid rgba(0, 229, 255, 0.45);
+      color: #E0F2FE;
+      font-weight: 700;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: transform 0.2s var(--spring), background-color 0.2s ease;
+    }
+
+    .quick-jump-pill.gold {
+      background: rgba(255, 214, 10, 0.16);
+      border-color: rgba(255, 214, 10, 0.55);
+      color: var(--tk-gold);
+    }
+
+    .quick-jump-pill:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Tipografía y Componentes Internos de Páginas 2 a 7 */
+    .page-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--border-card);
+    }
+
+    .page-tag {
+      background: rgba(0, 229, 255, 0.2);
+      color: var(--tk-blue);
+      font-family: var(--font-tech);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    html.dark .page-tag {
+      color: var(--tk-cyan);
+    }
+
+    .page-subtitle-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .page-h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 3.2vw, 2rem);
+      font-weight: 800;
+      margin-top: 0.75rem;
+      line-height: 1.2;
+    }
+
+    .page-h2 .accent-orange { color: var(--tk-orange); }
+    .page-h2 .accent-emerald { color: #059669; }
+    html.dark .page-h2 .accent-emerald { color: #34D399; }
+    .page-h2 .accent-cyan { color: var(--tk-blue-mid); }
+    html.dark .page-h2 .accent-cyan { color: var(--tk-cyan); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1rem;
+      margin-top: 1.1rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+
+    .info-card {
+      background: var(--bg-soft);
+      border: 2px solid var(--border-card);
+      border-radius: 18px;
+      padding: 1rem 1.15rem;
+      color: var(--text-main);
+      transition: transform 0.25s var(--spring), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .info-card:hover {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--tk-cyan);
+      box-shadow: 0 10px 22px rgba(7, 26, 64, 0.12);
+    }
+
+    .info-card.eco {
+      background: rgba(16, 185, 129, 0.09);
+      border-color: rgba(16, 185, 129, 0.45);
+    }
+
+    .info-card.navy-box {
+      background: linear-gradient(135deg, #071A40, #0D2B6B);
+      color: #FFFFFF;
+      border-color: rgba(0, 229, 255, 0.45);
+    }
+
+    .info-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .info-card p, .info-card li {
+      font-size: 0.88rem;
+    }
+
+    .info-card ul {
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    /* Vista Doble Página en Escritorio (>= 1024px) para Páginas 2 a 7 */
+    .double-spread {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 1024px) {
+      .double-spread {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.2rem;
+        align-items: start;
+      }
+    }
+
+    /* Pestañas de Filtro del Kit */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.9rem;
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: 0.45rem 0.9rem;
+      border-radius: 12px;
+      border: 2px solid var(--border-card);
+      background: var(--bg-soft);
+      color: var(--text-main);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: transform 0.2s var(--spring), background-color 0.2s ease;
+    }
+
+    .filter-btn.active {
+      background: var(--tk-navy);
+      color: var(--tk-gold);
+      border-color: var(--tk-cyan);
+    }
+
+    /* Simulador Matriz LED 5x5 Micro:bit */
+    .led-board {
+      background: #0F172A;
+      border: 3px solid var(--tk-gold);
+      border-radius: 18px;
+      padding: 0.85rem;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .led-grid-5x5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+
+    .mb-led {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: #2D1318;
+      border: 1.5px solid #581C27;
+      cursor: pointer;
+      transition: transform 0.15s var(--spring), background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .mb-led:hover {
+      transform: scale(1.15);
+    }
+
+    .mb-led.on {
+      background: #FF2A4B;
+      border-color: #FECDD3;
+      box-shadow: 0 0 12px #FF2A4B, 0 0 20px rgba(255, 42, 75, 0.7);
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.65rem;
+    }
+
+    .mini-btn {
+      min-height: 38px;
+      padding: 0.35rem 0.7rem;
+      border-radius: 10px;
+      border: none;
+      font-weight: 700;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: transform 0.2s var(--spring);
+    }
+
+    .mini-btn:hover { transform: scale(1.05); }
+
+    /* Pasaporte de Insignias */
+    .badge-row {
+      display: grid;
+      grid-template-columns: 64px 1fr 1fr;
+      gap: 0.45rem;
+      align-items: center;
+      background: var(--bg-soft);
+      padding: 0.45rem;
+      border-radius: 14px;
+      border: 1px solid var(--border-card);
+    }
+
+    @media (max-width: 600px) {
+      .badge-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .sem-chip {
+      background: var(--tk-navy);
+      color: var(--tk-gold);
+      font-family: var(--font-tech);
+      font-weight: 800;
+      font-size: 0.75rem;
+      text-align: center;
+      padding: 0.4rem 0.5rem;
+      border-radius: 10px;
+    }
+
+    .badge-toggle {
+      min-height: 44px;
+      padding: 0.45rem 0.75rem;
+      border-radius: 11px;
+      border: 1.5px solid var(--border-card);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.2s var(--spring), background-color 0.2s ease;
+    }
+
+    .badge-toggle.unlocked-mb {
+      background: linear-gradient(135deg, #FF8500, #F59E0B);
+      color: #071A40;
+      border-color: #FDE047;
+    }
+
+    .badge-toggle.unlocked-ar {
+      background: linear-gradient(135deg, #00E5FF, #3B82F6);
+      color: #071A40;
+      border-color: #FFFFFF;
+    }
+
+    /* Barra de Navegación Inferior */
+    .bottom-nav {
+      background: var(--bg-card);
+      border: 2px solid var(--border-card);
+      border-radius: 20px;
+      padding: 0.7rem 1rem;
+      box-shadow: 0 10px 25px rgba(7, 26, 64, 0.1);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .nav-arrow-btn {
+      min-height: 46px;
+      padding: 0.55rem 1.05rem;
+      border-radius: 14px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      cursor: pointer;
+      border: 2px solid var(--border-card);
+      background: var(--bg-soft);
+      color: var(--text-main);
+      transition: transform 0.22s var(--spring), background-color 0.2s ease;
+    }
+
+    .nav-arrow-btn.primary {
+      background: linear-gradient(180deg, #FFE033 0%, #FF8500 100%);
+      color: var(--tk-navy);
+      border-color: #FFF3B0;
+      box-shadow: 0 4px 0 #B84A00;
+    }
+
+    .nav-arrow-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+    }
+
+    .nav-arrow-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .dots-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .page-dot {
+      height: 12px;
+      width: 12px;
+      border-radius: 999px;
+      border: none;
+      background: #94A3B8;
+      cursor: pointer;
+      transition: width 0.28s var(--spring), background-color 0.2s ease;
+    }
+
+    .page-dot.active {
+      width: 32px;
+      background: var(--tk-orange);
+      box-shadow: 0 0 0 2px var(--tk-gold);
+    }
+
+    /* Footer Persistente con Logo Personal EL PROFE CARLOS en la parte inferior */
+    .site-footer {
+      position: relative;
+      z-index: 20;
+      background: #071A40;
+      color: #E0F2FE;
+      border-top: 3px solid var(--tk-orange);
+      padding: 0.85rem 1rem;
+      margin-top: auto;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .footer-personal-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(0, 229, 255, 0.4);
+      padding: 0.45rem 0.85rem;
+      border-radius: 18px;
+      transition: transform 0.28s var(--spring), border-color 0.2s ease;
+    }
+
+    .footer-personal-brand:hover {
+      transform: translate3d(0, -3px, 0) scale(1.02);
+      border-color: var(--tk-gold);
+    }
+
+    .footer-personal-logo {
+      width: 42px;
+      height: 42px;
+    }
+
+    .footer-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      justify-content: center;
+    }
+
+    .footer-chip {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.18);
+      color: #6EE7B7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .footer-chip.cyan {
+      background: rgba(0, 229, 255, 0.15);
+      color: var(--tk-cyan);
+      border-color: rgba(0, 229, 255, 0.35);
+    }
+
+    .footer-chip.offline-active {
+      background: rgba(255, 133, 0, 0.22);
+      color: var(--tk-gold);
+      border-color: rgba(255, 214, 10, 0.5);
+    }
+
+    .pwa-install-btn {
+      background: linear-gradient(135deg, #10B981, #059669);
+      border-color: #6EE7B7;
+      color: #FFFFFF;
+    }
+
+    /* Cajón Índice */
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(3, 10, 26, 0.72);
+      backdrop-filter: blur(4px);
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-overlay.open {
+      display: flex;
+    }
+
+    .drawer-panel {
+      width: 100%;
+      max-width: 390px;
+      height: 100%;
+      background: #071A40;
+      color: #FFFFFF;
+      border-left: 2px solid var(--tk-cyan);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-y: auto;
+    }
+
+    .drawer-item {
+      width: 100%;
+      min-height: 46px;
+      padding: 0.65rem 0.85rem;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      cursor: pointer;
+      text-align: left;
+      margin-bottom: 0.5rem;
+      transition: transform 0.2s var(--spring), background-color 0.2s ease;
+    }
+
+    .drawer-item.active {
+      background: linear-gradient(90deg, var(--tk-orange), #F59E0B);
+      color: var(--tk-navy);
+      border-color: var(--tk-gold);
+    }
+
+    /* Confeti ligero */
+    .confetti-dot {
+      position: fixed;
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: confettiDrop 1.1s ease-out forwards;
+    }
+
+    @keyframes confettiDrop {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 1; }
+      100% { transform: translate3d(var(--dx), var(--dy), 0) rotate(420deg); opacity: 0; }
+    }
+
+    @media (max-width: 380px) {
+      .topbar-inner { padding: 0.45rem 0.65rem; }
+      .ctrl-btn { padding: 0.4rem 0.55rem; }
+      .nav-arrow-btn { padding: 0.5rem 0.75rem; font-size: 0.84rem; }
+    }
+
+    @media (max-width: 640px) {
+      .author-logo-box { width: 68px; height: 68px; }
+    }
+  </style>
 </head>
 <body>
 
-  <!-- BARRA SUPERIOR CON LOGO TECH KIDS PRINCIPAL -->
+  <!-- Fondo de Circuitos PCB optimizado -->
+  <canvas id="pcb-canvas" aria-hidden="true"></canvas>
+
+  <!-- Cabecera Sticky -->
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand-techkids">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 76" width="240" height="57" role="img" aria-label="Logotipo Tech Kids">
-  <defs>
-    <linearGradient id="tkGradBlue" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1B365D"/>
-      <stop offset="100%" stop-color="#1E6FC7"/>
-    </linearGradient>
-    <linearGradient id="tkGradOrange" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF6B1A"/>
-      <stop offset="100%" stop-color="#FF944D"/>
-    </linearGradient>
-  </defs>
-  <!-- Emblema Robot / Chip -->
-  <rect x="6" y="10" width="56" height="56" rx="14" fill="url(#tkGradBlue)"/>
-  <line x1="34" y1="3" x2="34" y2="10" stroke="#FF6B1A" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="34" cy="3" r="3.5" fill="#FF6B1A"/>
-  <rect x="15" y="22" width="38" height="24" rx="7" fill="#0B1F3A"/>
-  <circle cx="26" cy="34" r="4.5" fill="#4DA3FF"/>
-  <circle cx="42" cy="34" r="4.5" fill="#FF6B1A"/>
-  <path d="M25 53 Q34 59 43 53" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  <!-- Pines laterales -->
-  <line x1="2" y1="28" x2="6" y2="28" stroke="#1E6FC7" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="2" y1="38" x2="6" y2="38" stroke="#1E6FC7" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="62" y1="28" x2="66" y2="28" stroke="#1E6FC7" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="62" y1="38" x2="66" y2="38" stroke="#1E6FC7" stroke-width="2.5" stroke-linecap="round"/>
-  <!-- Tipografía Tech Kids -->
-  <text x="76" y="40" font-family="Orbitron, 'Segoe UI', sans-serif" font-weight="900" font-size="27" fill="#1B365D" letter-spacing="0.5">TECH<tspan fill="url(#tkGradOrange)">KIDS</tspan></text>
-  <text x="77" y="58" font-family="'Nunito', 'Segoe UI', sans-serif" font-weight="700" font-size="11.5" fill="#475569" letter-spacing="1.4">ROBÓTICA · PROGRAMACIÓN · IA</text>
-</svg>
+      <button type="button" class="brand-btn" onclick="goToPage(1)" title="Ir a Portada Oficial">
+        <div class="brand-logo-wrap">
+          <img
+            class="logo-tech-kids"
+            src=""
+            alt="Logotipo Tech Kids"
+            width="44"
+            height="44"
+          >
+        </div>
+        <div>
+          <div class="brand-title">
+            <span class="t-gold">TECH</span><span class="t-orange">KIDS</span>
+            <span class="brand-badge">2026–2027</span>
+          </div>
+          <p class="brand-sub">Libro Web Interactivo • Bloque 0 + Lab</p>
+        </div>
+      </button>
+
+      <div class="topbar-controls">
+        <button type="button" id="btn-install-pwa" class="ctrl-btn pwa-install-btn" style="display:none;" onclick="triggerPwaInstall()" title="Instalar Libro Web como App Offline">
+          <span>📲</span>
+          <span class="ctrl-label">Instalar App</span>
+        </button>
+
+        <button type="button" class="ctrl-btn" onclick="toggleDrawer()" title="Abrir índice de páginas">
+          <span>📑</span>
+          <span class="ctrl-label">Índice</span>
+          <span id="page-pill" class="pill">1 / 7</span>
+        </button>
+
+        <button type="button" class="ctrl-btn" onclick="toggleSound()" title="Activar o silenciar sonido">
+          <span id="sound-icon">🔊</span>
+          <span id="sound-label" class="ctrl-label">Audio</span>
+        </button>
+
+        <button type="button" class="ctrl-btn" onclick="toggleTheme()" title="Cambiar entre Modo Día y Modo Espacial">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-label" class="ctrl-label">Noche</span>
+        </button>
       </div>
-      <div class="topbar-meta">
-        <span class="badge-demo">📘 Libro Web Demo · Directivos 2026-2027</span>
-        <a href="../index.html" class="btn-back-portfolio">← Volver a El Profe Carlos</a>
-      </div>
+    </div>
+    <div class="progress-track">
+      <div id="top-progress" class="progress-fill" style="width: 14.28%;"></div>
     </div>
   </header>
 
-  <!-- ENCABEZADO EDITORIAL INSTITUCIONAL -->
-  <section class="hero-editorial">
-    <div class="hero-container">
+  <!-- Cajón Índice Lateral -->
+  <div id="index-drawer" class="drawer-overlay" onclick="if(event.target===this) toggleDrawer()">
+    <aside class="drawer-panel" aria-label="Índice del libro">
       <div>
-        <span class="hero-kicker">Ecosistema EdTech &amp; Innovación STEM · Cartagena de Indias</span>
-        <h1>Libro Web Interactivo <span>Tech Kids</span></h1>
-        <p class="hero-desc">
-          Muestra pedagógica diseñada para rectores y coordinadores académicos. Cada semana integra <strong>6 pasos gamificados</strong>, actividades desconectadas (<em>Unplugged</em>) y laboratorios prácticos con hardware real bajo arquitectura <strong>100% Offline-First</strong>.
-        </p>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:0.85rem;border-bottom:1px solid rgba(255,255,255,0.15);margin-bottom:0.9rem;">
+          <div>
+            <h2 style="font-family:var(--font-display);font-size:1.15rem;color:var(--tk-gold);">Índice del Libro Demo</h2>
+            <p style="font-size:0.75rem;color:#BAE6FD;">Desliza o toca para navegar</p>
+          </div>
+          <button type="button" class="ctrl-btn" onclick="toggleDrawer()" aria-label="Cerrar índice">✕</button>
+        </div>
+        <div id="drawer-list"></div>
       </div>
-      <aside class="hero-summary-card" aria-label="Características del modelo pedagógico">
-        <h2>Estándar Curricular Tech Kids</h2>
-        <ul class="hero-summary-list">
-          <li>✔ Alineado a orientaciones de Tecnología e Informática (MEN)</li>
-          <li>✔ Dos trayectos progresivos: Micro:bit y Arduino UNO</li>
-          <li>✔ Funciona sin internet en salas de sistemas o tablets</li>
-          <li>✔ Enfoque sostenible: cero papel innecesario</li>
-        </ul>
-      </aside>
+
+      <div style="background:rgba(255,255,255,0.08);padding:0.75rem;border-radius:16px;border:1px solid rgba(0,229,255,0.35);">
+        <div style="display:flex;align-items:center;gap:0.75rem;">
+          <div class="profe-circle-frame" style="width:52px;height:52px;">
+            <img class="logo-profe-carlos" src="" alt="El Profe Carlos" width="52" height="52">
+          </div>
+          <div style="font-size:0.76rem;">
+            <p style="font-weight:800;color:var(--tk-gold);">El Profe Carlos</p>
+            <p style="color:#BAE6FD;">Kuarzo Colombia • Cartagena</p>
+            <p style="color:var(--tk-cyan);font-weight:700;">100% PWA Offline-First</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Área Principal del Libro (Con soporte Swipe Táctil) -->
+  <main class="main-wrap" id="swipe-area">
+    <div id="book-stage" class="book-stage">
+      <div id="book-viewport"></div>
     </div>
-  </section>
 
-  <!-- ÁREA INTERACTIVA PRINCIPAL -->
-  <main class="main-container">
-    <!-- 1. SELECTOR DE TRAYECTO (CAMINO 1 Y CAMINO 2) -->
-    <section class="path-selector" aria-label="Selector de trayecto de formación">
-      <button type="button" id="btn-path-microbit" class="path-btn active" onclick="selectPath('microbit')">
-        <div class="path-icon" aria-hidden="true">📟</div>
-        <div class="path-info">
-          <h3>Camino 1: Micro:bit</h3>
-          <p>7 a 10 años · Bloques MakeCode, lógica y sensores integrados</p>
-        </div>
+    <!-- Barra de Navegación Inferior -->
+    <nav class="bottom-nav" aria-label="Controles de página">
+      <button type="button" id="btn-prev" class="nav-arrow-btn" onclick="prevPage()">
+        <span>⬅️</span>
+        <span>Anterior</span>
       </button>
 
-      <button type="button" id="btn-path-arduino" class="path-btn" onclick="selectPath('arduino')">
-        <div class="path-icon" aria-hidden="true">🔌</div>
-        <div class="path-info">
-          <h3>Camino 2: Arduino UNO</h3>
-          <p>10 a 13 años · Circuitos en protoboard, electrónica y C++</p>
-        </div>
+      <div id="page-dots" class="dots-wrap"></div>
+
+      <button type="button" id="btn-next" class="nav-arrow-btn primary" onclick="nextPage()">
+        <span id="next-label">Siguiente</span>
+        <span>➡️</span>
       </button>
-    </section>
-
-    <!-- 2. BARRA DE SEMANAS (SEMANA 1, SEMANA 2, SEMANA 3 BLOQUEADA) -->
-    <section class="week-bar" aria-label="Navegación por semanas">
-      <div class="week-tabs">
-        <button type="button" id="week-tab-1" class="week-tab active" onclick="selectWeek(1)">
-          📖 Semana 1 · Activa
-        </button>
-        <button type="button" id="week-tab-2" class="week-tab" onclick="selectWeek(2)">
-          📖 Semana 2 · Activa
-        </button>
-        <button type="button" id="week-tab-3" class="week-tab locked" onclick="selectWeek(3)">
-          🔒 Semana 3 · Licencia Institucional
-        </button>
-      </div>
-      <div id="week-progress-pill" class="progress-pill">Progreso: 0/6 pasos completados</div>
-    </section>
-
-    <!-- 3. CONTENEDOR DINÁMICO DE LOS 6 PASOS PEDAGÓGICOS -->
-    <section id="lesson-shell" class="lesson-shell" aria-live="polite"></section>
+    </nav>
   </main>
 
-  <!-- SELLO INFERIOR DERECHA MÁS PEQUEÑO: EL PROFE CARLOS -->
-  <a href="https://elprofecarlos13.github.io/webelprofecarlos/" target="_blank" rel="noopener noreferrer" class="floating-author-badge" title="Desarrollado por El Profe Carlos — Carlos Simancas">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" width="168" height="42" role="img" aria-label="Logotipo El Profe Carlos">
-  <rect x="2" y="4" width="44" height="44" rx="11" fill="#1B365D"/>
-  <!-- Avatar minimalista con gafas y sin barba -->
-  <circle cx="24" cy="24" r="12" fill="#FDE68A"/>
-  <path d="M12 21 Q24 10 36 21" fill="#1E293B"/>
-  <!-- Gafas -->
-  <rect x="15" y="21" width="7.5" height="5.5" rx="1.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
-  <rect x="25.5" y="21" width="7.5" height="5.5" rx="1.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
-  <line x1="22.5" y1="23.5" x2="25.5" y2="23.5" stroke="#0F172A" stroke-width="1.4"/>
-  <!-- Sonrisa limpia -->
-  <path d="M20 30 Q24 33 28 30" stroke="#0F172A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  <!-- Texto marca -->
-  <text x="54" y="23" font-family="'Nunito', 'Segoe UI', sans-serif" font-weight="800" font-size="11" fill="#64748B" letter-spacing="0.8">EL PROFE</text>
-  <text x="54" y="40" font-family="Orbitron, 'Segoe UI', sans-serif" font-weight="900" font-size="16" fill="#1B365D">CARLOS<tspan fill="#FF6B1A">.</tspan></text>
-</svg>
-  </a>
-
-  <!-- FOOTER INSTITUCIONAL COMPLETO -->
+  <!-- Pie de Página Persistente con Logo Personal EL PROFE CARLOS en la parte inferior -->
   <footer class="site-footer">
-    <div class="footer-card">
-      <div>
-        <div class="footer-brand-row">
-          <div class="footer-logo-pill">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" width="168" height="42" role="img" aria-label="Logotipo El Profe Carlos">
-  <rect x="2" y="4" width="44" height="44" rx="11" fill="#1B365D"/>
-  <!-- Avatar minimalista con gafas y sin barba -->
-  <circle cx="24" cy="24" r="12" fill="#FDE68A"/>
-  <path d="M12 21 Q24 10 36 21" fill="#1E293B"/>
-  <!-- Gafas -->
-  <rect x="15" y="21" width="7.5" height="5.5" rx="1.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
-  <rect x="25.5" y="21" width="7.5" height="5.5" rx="1.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
-  <line x1="22.5" y1="23.5" x2="25.5" y2="23.5" stroke="#0F172A" stroke-width="1.4"/>
-  <!-- Sonrisa limpia -->
-  <path d="M20 30 Q24 33 28 30" stroke="#0F172A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  <!-- Texto marca -->
-  <text x="54" y="23" font-family="'Nunito', 'Segoe UI', sans-serif" font-weight="800" font-size="11" fill="#64748B" letter-spacing="0.8">EL PROFE</text>
-  <text x="54" y="40" font-family="Orbitron, 'Segoe UI', sans-serif" font-weight="900" font-size="16" fill="#1B365D">CARLOS<tspan fill="#FF6B1A">.</tspan></text>
-</svg>
-          </div>
-          <div>
-            <div class="footer-title">Creado por El Profe Carlos · 2026-2027</div>
-            <div style="font-size:0.86rem;color:#93C5FD;">Carlos William Simancas Alies · Docente de Robótica e IA y Desarrollador Web Full Stack</div>
-          </div>
+    <div class="footer-inner">
+      <div class="footer-personal-brand">
+        <div class="profe-circle-frame footer-personal-logo">
+          <img
+            class="logo-profe-carlos"
+            src=""
+            alt="Logotipo Personal El Profe Carlos"
+            width="42"
+            height="42"
+          >
         </div>
-        <p class="footer-sub">
-          "La tecnología no solo se usa, se crea, se piensa y se transforma." — Ecosistema EdTech Tech Kids 2026-2027, Cartagena de Indias, Bolívar, Colombia.
-        </p>
-        <div class="footer-socials">
-          <a href="https://elprofecarlos13.github.io/webelprofecarlos/" target="_blank" rel="noopener noreferrer" class="social-pill">🌐 Portafolio Web</a>
-          <a href="https://youtube.com/@elprofecarlos1" target="_blank" rel="noopener noreferrer" class="social-pill">▶ YouTube</a>
-          <a href="https://www.tiktok.com/@carlossimancas" target="_blank" rel="noopener noreferrer" class="social-pill">♪ TikTok</a>
-          <a href="https://instagram.com/carlos_simancas19" target="_blank" rel="noopener noreferrer" class="social-pill">📷 Instagram</a>
+        <div>
+          <p style="font-family:var(--font-display);font-weight:800;font-size:0.95rem;color:#FFFFFF;">
+            El Profe Carlos <span style="color:var(--tk-gold);">• Kuarzo Colombia</span>
+          </p>
+          <p style="font-size:0.76rem;color:#BAE6FD;">
+            Carlos Simancas Alies • <strong style="color:var(--tk-cyan);">Tech Kids 2026–2027</strong> • Cartagena de Indias
+          </p>
         </div>
       </div>
 
-      <div>
-        <h3 style="font-family:'Orbitron',sans-serif;font-size:0.98rem;color:#FDBA74;margin-bottom:0.75rem;">Contacto Directo e Institucional</h3>
-        <ul class="footer-contact-list">
-          <li>📍 <strong>Ubicación:</strong> Cartagena de Indias, Bolívar, Colombia</li>
-          <li>📲 <strong>WhatsApp / Teléfono:</strong> <a href="https://wa.me/573016779909" target="_blank" rel="noopener noreferrer">+57 301 677 9909</a></li>
-          <li>📧 <strong>Correo electrónico:</strong> <a href="mailto:csimancasa13@gmail.com">csimancasa13@gmail.com</a></li>
-          <li>🔗 <strong>Sitio oficial:</strong> <a href="https://elprofecarlos13.github.io/webelprofecarlos/" target="_blank" rel="noopener noreferrer">elprofecarlos13.github.io/webelprofecarlos</a></li>
-        </ul>
+      <div class="footer-tags">
+        <span class="footer-chip">🌱 Guía Reutilizable Cero Papel</span>
+        <span id="pwa-status-chip" class="footer-chip cyan">⚡ PWA Offline Lista</span>
       </div>
     </div>
-    <p class="footer-bottom-bar">
-      © 2026-2027 <strong>Tech Kids</strong> · Creado por <strong>El Profe Carlos</strong> (Carlos Simancas) · Todos los derechos reservados.
-    </p>
   </footer>
 
   <script>
-/* ==========================================================================
-   TECH KIDS 2026-2027 — MOTOR PEDAGÓGICO E INTERACTIVO (DEMO DIRECTIVOS)
-   Creado por El Profe Carlos (Carlos Simancas) · Cartagena, Colombia
-   ========================================================================== */
+    /* =========================================================================
+       LOGOTIPOS OFICIALES INCRUSTADOS (100% VECTORIALES Y AUTOCONTENIDOS OFFLINE)
+       ========================================================================= */
+    function svgToDataUri(svgStr) {
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgStr.trim());
+    }
 
-const CURRICULUM_DATA = {
-  microbit: {
-    id: "microbit",
-    name: "Camino 1: Micro:bit",
-    ageRange: "7 a 10 años · Primaria",
-    focus: "Lógica computacional, sensores integrados y programación por bloques (MakeCode).",
-    weeks: {
-      1: {
-        locked: false,
-        badge: "Módulo 1 · Semana 1 (Demo Activa)",
-        title: "¡Hola Mundo Digital! ¿Qué es la Micro:bit y cómo piensa?",
-        objective: "Comprender qué es un microcontrolador y programar tus primeras animaciones de luz en la pantalla LED de 5×5.",
-        steps: {
-          intro: {
-            title: "1. Introducción y Contextualización",
-            tag: "Inicio del Trayecto",
-            html: `
-              <div class="content-box">
-                <h4>¡Bienvenido al camino de los Jóvenes Inventores!</h4>
-                <p>Durante este trayecto vas a dejar de ser solo un espectador de pantallas para convertirte en un <strong>creador de tecnología</strong>. Usando tu creatividad y tu placa inteligente <strong>BBC Micro:bit</strong>, diseñarás juguetes, juegos y sistemas interactivos.</p>
-                <p><strong>Meta de la semana:</strong> Reconocer los componentes principales de la tarjeta y lograr que su matriz de 25 LEDs cobre vida con tu primera animación.</p>
-              </div>
-            `
-          },
-          reading: {
-            title: "2. Lectura Breve STEM: El Cerebro de Bolsillo",
-            tag: "Concepto Clave",
-            html: `
-              <div class="content-box">
-                <h4>¿Cómo piensa un robot pequeño?</h4>
-                <p>¿Alguna vez te has preguntado cómo sabe un microondas cuándo detenerse o cómo una pantalla muestra letras y dibujos? Todo eso es posible gracias a pequeños cerebros electrónicos llamados <strong>microcontroladores</strong>.</p>
-                <p>Tu <strong>Micro:bit</strong> es una computadora del tamaño de tu mano. Cuenta con <strong>25 diminutas luces rojas llamadas LEDs</strong>, dos botones programables (<strong>A</strong> y <strong>B</strong>) y sensores integrados capaces de detectar temperatura, luz, movimiento e inclinación.</p>
-                <p>Para que la Micro:bit realice una tarea, necesita instrucciones ordenadas paso a paso. A ese conjunto de instrucciones lo llamamos <strong>Código</strong> o <strong>Algoritmo</strong>.</p>
-              </div>
-            `
-          },
-          quiz: {
-            title: "3. Preguntas de Comprensión",
-            tag: "Autoevaluación Rápida",
-            questions: [
-              {
-                q: "1. ¿Cómo se llaman los 25 puntitos de luz que tiene la Micro:bit en su pantalla frontal?",
-                options: ["Píxeles LCD", "LEDs", "Bombillos halógenos"],
-                correct: 1,
-                explanation: "¡Exacto! La matriz frontal está formada por 25 diodos emisores de luz (LEDs) dispuestos en una cuadrícula de 5×5."
-              },
-              {
-                q: "2. ¿Qué puede 'sentir' la Micro:bit gracias a sus sensores internos?",
-                options: ["Temperatura, luz y movimiento", "Olor y sabor", "Solo teclas de un teclado externo"],
-                correct: 0,
-                explanation: "¡Muy bien! La placa integra sensores de temperatura, nivel de luz ambiental, acelerómetro y brújula."
-              },
-              {
-                q: "3. ¿Qué es un código o algoritmo?",
-                options: ["Un cable USB de colores", "Un conjunto de instrucciones ordenadas paso a paso", "Una batería portátil"],
-                correct: 1,
-                explanation: "¡Correcto! Un algoritmo es la secuencia lógica de pasos que el microcontrolador ejecuta."
-              }
-            ]
-          },
-          unplugged: {
-            title: "4. Tarea Desconectada: El Algoritmo del Robot Humano",
-            tag: "Sin Computador · Cero Papel Innecesario",
-            html: `
-              <div class="content-box unplugged">
-                <h4>Misión: Programar sin pantallas</h4>
-                <p>Imagina que un compañero o familiar se convierte en un robot que <strong>solo entiende instrucciones exactas</strong>.</p>
-                <ol>
-                  <li>Diseña los pasos precisos (un algoritmo) para que tu "Robot Humano" camine desde la puerta del salón hasta el escritorio y tome un lápiz (Ejemplo: <em>1. Dar 3 pasos al frente. 2. Girar 90° a la derecha. 3. Bajar la mano...</em>).</li>
-                  <li>Pon a prueba las instrucciones en vivo.</li>
-                  <li><strong>Depuración (Debugging):</strong> Si tu robot choca contra una silla o gira mal, identifica en qué paso falló la instrucción y corrígela.</li>
-                </ol>
-              </div>
-            `
-          },
-          project: {
-            title: "5. Proyecto Práctico 1: Mi Primer Latido Digital",
-            tag: "Laboratorio MakeCode",
-            html: `
-              <p><strong>El Reto:</strong> Programar la pantalla LED para que muestre un corazón que palpite (alternando entre corazón grande y corazón pequeño) simulando un latido constante.</p>
-              <div class="materials-strip">
-                <span class="mat-chip">💻 Computador / Tablet</span>
-                <span class="mat-chip">🧩 Editor MakeCode (Offline/Web)</span>
-                <span class="mat-chip">🔌 Cable Micro-USB</span>
-                <span class="mat-chip">📟 Placa Micro:bit</span>
-              </div>
-              <div class="content-box">
-                <h4>Pasos de Programación en Bloques (MakeCode):</h4>
-                <ol>
-                  <li>Abre <strong>MakeCode</strong> y crea un proyecto nuevo llamado <code>Latido</code>.</li>
-                  <li>Dentro del bloque azul <strong>por siempre</strong>, inserta <strong>mostrar icono (Corazón grande)</strong>.</li>
-                  <li>Debajo, agrega una <strong>pausa (ms) de 500</strong> (medio segundo).</li>
-                  <li>Agrega <strong>mostrar icono (Corazón pequeño)</strong> seguido de otra <strong>pausa (ms) de 500</strong>.</li>
-                  <li>Conecta tu Micro:bit por USB y pulsa <strong>Descargar</strong> para transferir el programa.</li>
-                </ol>
-                <div class="makecode-blocks" aria-label="Vista previa de bloques MakeCode">
-                  <div class="mc-block mc-forever">🔄 por siempre</div>
-                  <div class="mc-block mc-basic">❤️ mostrar icono [Corazón Grande]</div>
-                  <div class="mc-block mc-basic">⏱️ pausa (ms) 500</div>
-                  <div class="mc-block mc-basic">💓 mostrar icono [Corazón Pequeño]</div>
-                  <div class="mc-block mc-basic">⏱️ pausa (ms) 500</div>
-                </div>
-              </div>
-            `
-          },
-          reflection: {
-            title: "6. Pregunta de Reflexión: Aplicación en la Vida Real",
-            tag: "Pensamiento Crítico",
-            html: `
-              <div class="content-box reflection">
-                <h4>Conectando el aula con el mundo real</h4>
-                <p><strong>Pregunta guía para debate en clase:</strong> ¿En qué aparatos de tu casa, de la calle o de los automóviles has visto luces que parpadean para comunicar un mensaje sin usar palabras?</p>
-                <p><em>Pista de análisis:</em> Piensa en las luces direccionales de un vehículo al girar, las balizas de emergencia o los indicadores de carga de una batería.</p>
-              </div>
-            `
-          }
-        }
+    const TECH_KIDS_LOGO_DATA_URI = svgToDataUri(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+        <defs>
+          <radialGradient id="tkBg" cx="50%" cy="42%" r="58%">
+            <stop offset="0%" stop-color="#15449E"/>
+            <stop offset="55%" stop-color="#0A245E"/>
+            <stop offset="100%" stop-color="#04102E"/>
+          </radialGradient>
+          <linearGradient id="tkGold" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFE63B"/>
+            <stop offset="55%" stop-color="#FF9E00"/>
+            <stop offset="100%" stop-color="#E65C00"/>
+          </linearGradient>
+          <path id="tkBottomArc1" d="M 56,245 A 152,152 0 0,0 344,245"/>
+          <path id="tkBottomArc2" d="M 88,284 A 136,136 0 0,0 312,284"/>
+        </defs>
+        <circle cx="200" cy="200" r="196" fill="#FFFFFF"/>
+        <circle cx="200" cy="200" r="188" fill="url(#tkBg)" stroke="#071A40" stroke-width="6"/>
+        <circle cx="200" cy="200" r="179" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+        <circle cx="200" cy="200" r="171" fill="none" stroke="#00E5FF" stroke-width="2.5"/>
+
+        <!-- Trazos PCB laterales -->
+        <g stroke="#00E5FF" stroke-width="2.6" fill="none" stroke-linecap="round">
+          <polyline points="28,165 52,165 68,182 68,215"/>
+          <circle cx="68" cy="219" r="4.5" fill="#0A245E"/>
+          <polyline points="372,165 348,165 332,182 332,215"/>
+          <circle cx="332" cy="219" r="4.5" fill="#0A245E"/>
+          <polyline points="92,315 115,315 128,326"/>
+          <circle cx="90" cy="315" r="4" fill="#0A245E"/>
+          <polyline points="308,315 285,315 272,326"/>
+          <circle cx="310" cy="315" r="4" fill="#0A245E"/>
+        </g>
+
+        <!-- Placa Arduino UNO estilizada detrás de KIDS -->
+        <g transform="translate(132, 212) rotate(-18)">
+          <rect x="0" y="0" width="96" height="66" rx="6" fill="#00979D" stroke="#00E5FF" stroke-width="2"/>
+          <rect x="-6" y="10" width="14" height="16" rx="2" fill="#CBD5E1"/>
+          <rect x="-4" y="42" width="12" height="14" rx="2" fill="#1E293B"/>
+          <rect x="26" y="34" width="52" height="14" rx="2" fill="#0F172A"/>
+          <circle cx="26" cy="16" r="6" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+          <circle cx="36" cy="16" r="6" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+          <text x="48" y="20" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="9" font-weight="bold">UNO</text>
+        </g>
+
+        <!-- Texto 3D TECH -->
+        <text x="200" y="158" text-anchor="middle" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="92" fill="#7C2D12" letter-spacing="3">TECH</text>
+        <text x="200" y="152" text-anchor="middle" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="92" fill="url(#tkGold)" stroke="#FFF3B0" stroke-width="2.5" letter-spacing="3">TECH</text>
+
+        <!-- Texto 3D KIDS -->
+        <text x="200" y="246" text-anchor="middle" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="88" fill="#7C2D12" letter-spacing="3">KIDS</text>
+        <text x="200" y="240" text-anchor="middle" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="88" fill="url(#tkGold)" stroke="#FFF3B0" stroke-width="2.5" letter-spacing="3">KIDS</text>
+
+        <!-- Subtítulos arqueados inferiores -->
+        <text fill="#FFFFFF" font-family="'Trebuchet MS', Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="1.2">
+          <textPath href="#tkBottomArc1" startOffset="50%" text-anchor="middle">ROBÓTICA Y PROGRAMACIÓN</textPath>
+        </text>
+        <text fill="#00E5FF" font-family="'Trebuchet MS', Arial, sans-serif" font-weight="800" font-size="21" letter-spacing="0.8">
+          <textPath href="#tkBottomArc2" startOffset="50%" text-anchor="middle">con el Profe Carlos</textPath>
+        </text>
+      </svg>
+    `);
+
+    const PROFE_CARLOS_LOGO_DATA_URI = svgToDataUri(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+        <defs>
+          <path id="pcTopArc" d="M 66,184 A 136,136 0 0,1 334,184"/>
+          <path id="pcBottomArc" d="M 68,236 A 138,138 0 0,0 332,236"/>
+        </defs>
+        <circle cx="200" cy="200" r="196" fill="#FFFFFF"/>
+
+        <!-- Arcos laterales azul acero -->
+        <path d="M 74,98 A 164,164 0 0,0 84,312" fill="none" stroke="#6488C4" stroke-width="11" stroke-linecap="round"/>
+        <path d="M 326,98 A 164,164 0 0,1 316,312" fill="none" stroke="#6488C4" stroke-width="11" stroke-linecap="round"/>
+
+        <!-- Textos arqueados EL PROFE / CARLOS -->
+        <text fill="#172B78" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="44" letter-spacing="2">
+          <textPath href="#pcTopArc" startOffset="50%" text-anchor="middle">EL PROFE</textPath>
+        </text>
+        <text fill="#172B78" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="46" letter-spacing="2">
+          <textPath href="#pcBottomArc" startOffset="50%" text-anchor="middle">CARLOS</textPath>
+        </text>
+
+        <!-- Cabello estilizado azul marino -->
+        <path d="M 105,186
+                 C 86,184 82,160 105,152
+                 C 88,144 90,130 112,130
+                 C 94,118 98,104 126,110
+                 C 138,84 176,78 198,94
+                 C 214,82 224,72 224,66
+                 C 246,72 252,86 250,94
+                 C 278,94 294,116 286,140
+                 C 304,132 312,136 298,146
+                 C 312,146 314,152 296,154
+                 C 314,162 320,178 318,194
+                 L 306,194
+                 C 306,174 296,166 282,166
+                 C 264,166 250,158 242,148
+                 C 214,162 166,168 122,168
+                 L 122,192
+                 L 105,192 Z"
+              fill="#172B78"/>
+
+        <!-- Contorno facial inferior -->
+        <path d="M 124,238 L 124,252 C 124,274 142,286 168,286 L 232,286 C 258,286 276,274 276,252 L 276,238"
+              fill="none" stroke="#172B78" stroke-width="8" stroke-linecap="round"/>
+
+        <!-- Gafas rectangulares redondeadas -->
+        <rect x="94" y="192" width="94" height="58" rx="22" fill="#FFFFFF" stroke="#112266" stroke-width="8.5"/>
+        <rect x="212" y="192" width="94" height="58" rx="22" fill="#FFFFFF" stroke="#112266" stroke-width="8.5"/>
+        <path d="M 186,202 Q 200,196 214,202" fill="none" stroke="#112266" stroke-width="9" stroke-linecap="round"/>
+
+        <!-- Pupilas en media luna -->
+        <path d="M 148,205 A 18,18 0 1,0 164,225 A 13,13 0 1,1 148,205 Z" fill="#172B78"/>
+        <path d="M 262,205 A 18,18 0 1,0 278,225 A 13,13 0 1,1 262,205 Z" fill="#172B78"/>
+
+        <!-- Sonrisa y chiva triangular -->
+        <path d="M 174,256 Q 200,268 226,256" fill="none" stroke="#172B78" stroke-width="5.5" stroke-linecap="round"/>
+        <polygon points="186,267 214,267 200,282" fill="#172B78"/>
+      </svg>
+    `);
+
+    function applyOfficialLogos() {
+      document.querySelectorAll('.logo-tech-kids').forEach((img) => {
+        img.src = TECH_KIDS_LOGO_DATA_URI;
+      });
+      document.querySelectorAll('.logo-profe-carlos').forEach((img) => {
+        img.src = PROFE_CARLOS_LOGO_DATA_URI;
+      });
+    }
+
+    /* =========================================================================
+       ESTADO Y CONFIGURACIÓN DEL LIBRO INTERACTIVO (CON PERSISTENCIA OFFLINE)
+       ========================================================================= */
+    const TOTAL_PAGES = 7;
+    let currentPage = 1;
+    let kitFilter = 'all';
+    let soundEnabled = true;
+    let isDark = false;
+    let unlockedBadges = [];
+    let deferredInstallPrompt = null;
+
+    try {
+      unlockedBadges = JSON.parse(localStorage.getItem('tk_badges_v2') || '[]');
+      const savedState = JSON.parse(localStorage.getItem('tk_pwa_state_v1') || '{}');
+      if (savedState.currentPage >= 1 && savedState.currentPage <= TOTAL_PAGES) {
+        currentPage = savedState.currentPage;
+      }
+      if (savedState.kitFilter) kitFilter = savedState.kitFilter;
+      if (typeof savedState.isDark === 'boolean') {
+        isDark = savedState.isDark;
+        document.documentElement.classList.toggle('dark', isDark);
+      }
+    } catch (e) {
+      unlockedBadges = [];
+    }
+
+    function savePwaState() {
+      try {
+        localStorage.setItem('tk_pwa_state_v1', JSON.stringify({
+          currentPage,
+          kitFilter,
+          isDark
+        }));
+      } catch (e) {}
+    }
+
+    /* Estado de simuladores interactivos (Página 7) */
+    let mbMode = 'heart';
+    let mbHeartbeatTimer = null;
+    let mbBeatBig = true;
+    let mbCustomGrid = [
+      0,1,0,1,0,
+      1,1,1,1,1,
+      1,1,1,1,1,
+      0,1,1,1,0,
+      0,0,1,0,0
+    ];
+    let arduinoBlinkActive = true;
+    let arduinoLedOn = true;
+    let arduinoTimer = null;
+    let quizFeedback = '';
+
+    const MB_PATTERNS = {
+      heartBig: [
+        0,1,0,1,0,
+        1,1,1,1,1,
+        1,1,1,1,1,
+        0,1,1,1,0,
+        0,0,1,0,0
+      ],
+      heartSmall: [
+        0,0,0,0,0,
+        0,1,0,1,0,
+        0,1,1,1,0,
+        0,0,1,0,0,
+        0,0,0,0,0
+      ],
+      smile: [
+        0,1,0,1,0,
+        0,1,0,1,0,
+        0,0,0,0,0,
+        1,0,0,0,1,
+        0,1,1,1,0
+      ],
+      star: [
+        0,0,1,0,0,
+        0,1,1,1,0,
+        1,1,1,1,1,
+        0,1,1,1,0,
+        1,0,0,0,1
+      ]
+    };
+
+    const PAGES_META = [
+      { num: 1, label: 'Pág. 1 • Portada Oficial', icon: '📘' },
+      { num: 2, label: 'Pág. 2 • Créditos y Mapa 60 Págs.', icon: '🗺️' },
+      { num: 3, label: 'Pág. 3 • Bienvenida del Profe Carlos', icon: '👋' },
+      { num: 4, label: 'Pág. 4 • Ecosistema Maker Rural', icon: '⚡' },
+      { num: 5, label: 'Pág. 5 • Inventario del Kit', icon: '🧰' },
+      { num: 6, label: 'Pág. 6 • Seguridad y 16 Insignias', icon: '🏆' },
+      { num: 7, label: 'Lab • Mini-Taller Semana 1', icon: '🎮' }
+    ];
+
+    const KIT_ITEMS = [
+      {
+        cat: 'microbit',
+        icon: '📟',
+        name: 'Placa BBC Micro:bit V2',
+        tag: 'Trayecto 1 • 7–10 años',
+        desc: 'Microcomputadora con matriz de 25 LEDs rojos, 2 botones (A/B), acelerómetro 3D, sensor de luz, temperatura y radio.'
       },
-      2: {
-        locked: false,
-        badge: "Módulo 1 · Semana 2 (Demo Activa)",
-        title: "Matemáticas y Azar: ¡Creando un Dado Digital Mágico!",
-        objective: "Comprender cómo los computadores almacenan información en variables y cómo generan números aleatorios para tomar decisiones al azar.",
-        steps: {
-          intro: {
-            title: "1. Introducción y Contextualización",
-            tag: "Memoria y Lógica",
-            html: `
-              <div class="content-box">
-                <h4>¿Cómo recuerdan los videojuegos tu puntaje?</h4>
-                <p>En esta segunda semana descubriremos cómo darle <strong>memoria</strong> a nuestra placa Micro:bit y cómo combinar su sensor de movimiento (acelerómetro) con las matemáticas para construir un dado electrónico listo para juegos de mesa.</p>
-              </div>
-            `
-          },
-          reading: {
-            title: "2. Lectura Breve STEM: Las Cajitas Mágicas y el Azar",
-            tag: "Variables y Aleatoriedad",
-            html: `
-              <div class="content-box">
-                <h4>Variables y Números Aleatorios</h4>
-                <p>Imagina una caja etiquetada con la palabra <strong>"Puntos"</strong>. Cada vez que ganas un reto, guardas una ficha dentro. En programación, a ese espacio de memoria lo llamamos <strong>Variable</strong>: almacena un dato que puede cambiar durante el programa (como tu edad, un marcador o el número de un dado).</p>
-                <p>Además, cuando pedimos a la Micro:bit un número <strong>al azar (aleatorio)</strong>, su procesador matemático escoge un valor impredecible dentro de un rango definido, por ejemplo entre <strong>1 y 6</strong>.</p>
-              </div>
-            `
-          },
-          quiz: {
-            title: "3. Preguntas de Comprensión",
-            tag: "Autoevaluación Rápida",
-            questions: [
-              {
-                q: "1. ¿Qué es una variable en programación?",
-                options: ["Un botón físico de la placa", "Un espacio de memoria donde se guarda un dato que puede cambiar", "Un cable de alimentación"],
-                correct: 1,
-                explanation: "¡Correcto! Una variable actúa como un contenedor con nombre que guarda valores cambiantes."
-              },
-              {
-                q: "2. Si creas una variable llamada 'Edad', ¿el número guardado puede actualizarse el próximo año?",
-                options: ["Sí, porque las variables están diseñadas para actualizar su valor", "No, jamás puede cambiar", "Solo cambiando de computador"],
-                correct: 0,
-                explanation: "¡Exacto! Esa es la ventaja principal de usar variables en lugar de valores fijos."
-              },
-              {
-                q: "3. ¿Qué significa generar un número al azar entre 1 y 6?",
-                options: ["Que siempre saldrá el número 6", "Que la placa elige de forma impredecible cualquier entero del 1 al 6", "Que el número avanza en orden 1, 2, 3"],
-                correct: 1,
-                explanation: "¡Muy bien! Cada lanzamiento tiene la misma probabilidad de ocurrir."
-              }
-            ]
-          },
-          unplugged: {
-            title: "4. Tarea Desconectada: El Coleccionista de Variables",
-            tag: "Sin Computador · Lógica Cotidiana",
-            html: `
-              <div class="content-box unplugged">
-                <h4>Misión: Clasificando datos variables</h4>
-                <p>Dibuja 3 contenedores en tu cuaderno o ficha de trabajo y asígnales estas etiquetas exactas:</p>
-                <ul>
-                  <li><strong>Caja 1:</strong> <code>Mi_Juego_Favorito</code></li>
-                  <li><strong>Caja 2:</strong> <code>Numero_De_Calzado</code></li>
-                  <li><strong>Caja 3:</strong> <code>Clima_De_Hoy</code></li>
-                </ul>
-                <p>Escribe dentro de cada caja el valor actual y responde: <strong>¿Cuál de estas 3 variables cambia todos los días y cuál cambia muy pocas veces al año?</strong></p>
-              </div>
-            `
-          },
-          project: {
-            title: "5. Proyecto Práctico 2: Dado Electrónico Sensible al Movimiento",
-            tag: "Laboratorio MakeCode",
-            html: `
-              <p><strong>El Reto:</strong> Programar la Micro:bit para que, al agitarla, genere un número aleatorio del 1 al 6, lo guarde en una variable llamada <code>Dado</code> y lo muestre en la matriz LED.</p>
-              <div class="materials-strip">
-                <span class="mat-chip">💻 Computador / Tablet</span>
-                <span class="mat-chip">🧩 Editor MakeCode</span>
-                <span class="mat-chip">🔌 Cable Micro-USB</span>
-                <span class="mat-chip">📟 Placa Micro:bit (Acelerómetro)</span>
-              </div>
-              <div class="content-box">
-                <h4>Pasos de Programación en Bloques (MakeCode):</h4>
-                <ol>
-                  <li>En la categoría <strong>Variables</strong>, crea una variable llamada <code>Dado</code>.</li>
-                  <li>Desde <strong>Entrada</strong>, arrastra el bloque evento <strong>al agitar</strong>.</li>
-                  <li>Dentro, coloca <strong>fijar Dado a</strong> y encaja el bloque matemático <strong>escoger al azar de 1 a 6</strong>.</li>
-                  <li>Finalmente, inserta <strong>mostrar número (Dado)</strong> desde la categoría <strong>Básico</strong>.</li>
-                </ol>
-                <div class="makecode-blocks" aria-label="Vista previa de bloques MakeCode">
-                  <div class="mc-block mc-input">📳 al agitar</div>
-                  <div class="mc-block mc-var">📦 fijar [Dado] a → 🎲 escoger al azar de 1 a 6</div>
-                  <div class="mc-block mc-basic">🔢 mostrar número (Dado)</div>
-                </div>
-              </div>
-            `
-          },
-          reflection: {
-            title: "6. Pregunta de Reflexión: Aplicación en la Vida Real",
-            tag: "Pensamiento Crítico",
-            html: `
-              <div class="content-box reflection">
-                <h4>Matemáticas y azar en la industria digital</h4>
-                <p><strong>Pregunta guía:</strong> ¿En qué videojuegos, sorteos o aplicaciones cotidianas has visto que se utilicen variables o números aleatorios?</p>
-                <p><em>Pista de análisis:</em> Piensa en el marcador de vidas de un personaje, los cofres sorpresa o la mezcla aleatoria de canciones en una lista de reproducción.</p>
-              </div>
-            `
-          }
-        }
+      {
+        cat: 'microbit',
+        icon: '🔌',
+        name: 'Cable Micro-USB de Datos',
+        tag: 'Trayecto 1 • 7–10 años',
+        desc: 'Permite transferir programas desde MakeCode Offline y alimentar la placa desde el computador o powerbank.'
       },
-      3: {
-        locked: true,
-        badge: "Módulo 2 · Semana 3 (Contenido Licenciado)",
-        title: "Midiendo nuestro entorno: Sensores de Temperatura y Luz",
-        projectPreview: "Proyecto Práctico 3: La Estación Meteorológica Portátil (Lectura en °C y sensor fotoeléctrico LED 0–255)",
-        summary: "Los estudiantes convierten la placa Micro:bit en un instrumento científico portátil para medir variaciones térmicas y niveles de iluminación ambiental en el aula."
+      {
+        cat: 'arduino',
+        icon: '🤖',
+        name: 'Placa Arduino UNO R3',
+        tag: 'Trayecto 2 • 10–13 años',
+        desc: 'Tarjeta con microcontrolador ATmega328P, 14 pines digitales (0–13), 6 analógicos (A0–A5) y salidas de 5V y GND.'
+      },
+      {
+        cat: 'arduino',
+        icon: '🎛️',
+        name: 'Protoboard 400 Puntos',
+        tag: 'Trayecto 2 • 10–13 años',
+        desc: 'Placa de pruebas sin soldadura para armar, depurar y reutilizar circuitos electrónicos en cada clase.'
+      },
+      {
+        cat: 'arduino',
+        icon: '🦇',
+        name: 'Sensor Ultrasónico HC-SR04',
+        tag: 'Trayecto 2 • 10–13 años',
+        desc: 'Mide distancias entre 2 cm y 400 cm mediante ondas ultrasónicas con sus pines Trig (emisor) y Echo (receptor).'
+      },
+      {
+        cat: 'arduino',
+        icon: '🚦',
+        name: '3 Diodos LED (Rojo, Amarillo, Verde)',
+        tag: 'Trayecto 2 • 10–13 años',
+        desc: 'Luces semiconductoras con polaridad: pata larga Ánodo (+) al pin digital y pata corta Cátodo (-) a GND.'
+      },
+      {
+        cat: 'arduino',
+        icon: '⚡',
+        name: '3 Resistencias de 220 Ω',
+        tag: 'Trayecto 2 • 10–13 años',
+        desc: 'Código de colores Rojo-Rojo-Marrón. Limitan la corriente eléctrica para proteger cada LED y evitar sobrecargas.'
+      },
+      {
+        cat: 'arduino',
+        icon: '🔊',
+        name: 'Buzzer Piezoeléctrico Activo/Pasivo',
+        tag: 'Trayecto 2 • 10–13 años',
+        desc: 'Genera tonos musicales y sirenas de alarma en Hertz (Hz) usando la instrucción tone() en C++.'
+      },
+      {
+        cat: 'arduino',
+        icon: '🧵',
+        name: 'Set de 10 Cables Jumper',
+        tag: 'Trayecto 2 • 10–13 años',
+        desc: 'Cables flexibles Macho-Macho y Macho-Hembra para interconectar sensores y pines sin herramientas.'
+      }
+    ];
+
+    const BADGES_LIST = [
+      { sem: 1, mb: '💓 Primer Latido Digital', ar: '🚨 Faro de Emergencia' },
+      { sem: 2, mb: '🎲 Dado Electrónico', ar: '🚦 Semáforo Automático' },
+      { sem: 3, mb: '🌦️ Estación Climática', ar: '🦇 Telémetro HC-SR04' },
+      { sem: 4, mb: '📐 Nivel de Burbuja 3D', ar: '🚗 Asistente de Parqueo' },
+      { sem: 5, mb: '👟 Podómetro Deportivo', ar: '🛡️ Centinela Perimetral' },
+      { sem: 6, mb: '🐾 Mascota Bit-Pet', ar: '⏱️ Reversa Adaptativa' },
+      { sem: 7, mb: '📡 Mando por Radio', ar: '🔊 Sirena Bitonal (Hz)' },
+      { sem: 8, mb: '🏅 Joven Inventor', ar: '🎓 Creador Tecnológico' }
+    ];
+
+    /* =========================================================================
+       MOTOR DE AUDIO SINTETIZADO LOCAL (CERO ARCHIVOS EXTERNOS)
+       ========================================================================= */
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx && (window.AudioContext || window.webkitAudioContext)) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playPop() {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(520, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(780, ctx.currentTime + 0.075);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.08);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.085);
+      } catch (e) {}
+    }
+
+    function playWin() {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const notes = [523.25, 659.25, 783.99, 1046.5];
+        notes.forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'triangle';
+          const t0 = ctx.currentTime + i * 0.075;
+          osc.frequency.setValueAtTime(freq, t0);
+          gain.gain.setValueAtTime(0.09, t0);
+          gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.22);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(t0);
+          osc.stop(t0 + 0.24);
+        });
+      } catch (e) {}
+    }
+
+    function burstConfetti(x, y) {
+      const colors = ['#00E5FF', '#FFD60A', '#FF8500', '#10B981', '#FFFFFF'];
+      for (let i = 0; i < 18; i++) {
+        const dot = document.createElement('span');
+        dot.className = 'confetti-dot';
+        dot.style.left = x + 'px';
+        dot.style.top = y + 'px';
+        dot.style.background = colors[i % colors.length];
+        const angle = (Math.PI * 2 * i) / 18;
+        const dist = 45 + Math.random() * 75;
+        dot.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+        dot.style.setProperty('--dy', (Math.sin(angle) * dist + 40) + 'px');
+        document.body.appendChild(dot);
+        setTimeout(() => dot.remove(), 1150);
       }
     }
-  },
-  arduino: {
-    id: "arduino",
-    name: "Camino 2: Arduino UNO",
-    ageRange: "10 a 13 años · Primaria Alta y Secundaria",
-    focus: "Circuitos físicos en protoboard, electrónica real y programación estructurada en C++.",
-    weeks: {
-      1: {
-        locked: false,
-        badge: "Módulo 1 · Semana 1 (Demo Activa)",
-        title: "Energía y Control: Introducción a la Placa Arduino UNO",
-        objective: "Comprender la relación entre hardware y software, identificar cómo fluye la corriente eléctrica y programar tu primer circuito físico con un LED en C++.",
-        steps: {
-          intro: {
-            title: "1. Introducción y Contextualización",
-            tag: "Inicio Mecatrónico",
-            html: `
-              <div class="content-box">
-                <h4>¡Bienvenido al programa Creadores Tecnológicos!</h4>
-                <p>En este trayecto darás el salto hacia la <strong>electrónica real</strong>, el código estructurado en <strong>C++</strong> y el diseño mecatrónico. Pasarás del esquema teórico al montaje físico conectando componentes electrónicos verdaderos sobre una <strong>Protoboard</strong>.</p>
-              </div>
-            `
-          },
-          reading: {
-            title: "2. Lectura Breve STEM: El Lenguaje de la Electricidad",
-            tag: "Fundamentos Eléctricos",
-            html: `
-              <div class="content-box">
-                <h4>Estados Digitales: HIGH (5V) y LOW (0V)</h4>
-                <p>Los microcontroladores no entienden palabras; interpretan niveles de energía eléctrica mediante lenguaje binario: <strong>1 (HIGH / Encendido a 5 Voltios)</strong> y <strong>0 (LOW / Apagado a 0 Voltios)</strong>.</p>
-                <p>La placa <strong>Arduino UNO</strong> (basada en el microcontrolador <strong>ATmega328P</strong>) posee <strong>Pines Digitales</strong> que envían o cortan energía. Para que la corriente fluya y encienda un LED de forma segura, siempre debemos protegerlo con una resistencia y cerrar el circuito hacia <strong>Tierra (GND)</strong>.</p>
-              </div>
-            `
-          },
-          quiz: {
-            title: "3. Preguntas de Comprensión",
-            tag: "Autoevaluación Rápida",
-            questions: [
-              {
-                q: "1. En la electrónica digital de Arduino, ¿qué significan los estados HIGH y LOW?",
-                options: ["Encendido con 5V (1) y Apagado con 0V (0)", "Subir y bajar el volumen", "Conectar y desconectar internet"],
-                correct: 0,
-                explanation: "¡Correcto! HIGH entrega 5 Voltios en el pin digital y LOW lo lleva a 0 Voltios."
-              },
-              {
-                q: "2. ¿Cuál es la función del pin GND (Ground / Tierra) en un circuito?",
-                options: ["Cerrar el circuito eléctrico como referencia negativa (0V)", "Aumentar el voltaje a 12V", "Guardar archivos de audio"],
-                correct: 0,
-                explanation: "¡Exacto! Sin conexión a GND el circuito queda abierto y no circula corriente."
-              },
-              {
-                q: "3. ¿Cuál es el nombre del microcontrolador principal de la placa Arduino UNO?",
-                options: ["ATmega328P", "Snapdragon 8", "Apple M2"],
-                correct: 0,
-                explanation: "¡Muy bien! El chip ATmega328P es el cerebro que ejecuta el código C++ cargado en la placa."
-              }
-            ]
-          },
-          unplugged: {
-            title: "4. Tarea Desconectada: Mapa de la Red Eléctrica Doméstica",
-            tag: "Sin Computador · Análisis de Circuitos",
-            html: `
-              <div class="content-box unplugged">
-                <h4>Misión: Identificando circuitos en tu entorno</h4>
-                <p>Dibuja en tu cuaderno o guía 3 aparatos eléctricos o luminarias del hogar y clasifica sus 3 elementos fundamentales:</p>
-                <ol>
-                  <li><strong>Fuente de Energía:</strong> ¿De dónde proviene la electricidad? (Ej. Toma corriente o batería).</li>
-                  <li><strong>Controlador / Interruptor:</strong> ¿Qué elemento abre o cierra el paso de corriente? (Ej. Interruptor de pared).</li>
-                  <li><strong>Receptor / Salida:</strong> ¿Qué componente transforma la energía en luz o movimiento? (Ej. Bombillo LED o ventilador).</li>
-                </ol>
-                <p><strong>Pregunta de análisis:</strong> ¿Qué ocurre con el flujo de electrones cuando el interruptor está abierto?</p>
-              </div>
-            `
-          },
-          project: {
-            title: "5. Proyecto Práctico 1: El Faro de Emergencia (BLINK)",
-            tag: "Montaje + Código C++",
-            html: `
-              <p><strong>El Reto:</strong> Construir un circuito físico en protoboard y programarlo en C++ para que un LED parpadee cada segundo como una baliza de señalización.</p>
-              <div class="materials-strip">
-                <span class="mat-chip">🔌 Arduino UNO + Cable USB</span>
-                <span class="mat-chip">🎛️ Protoboard</span>
-                <span class="mat-chip">💡 1 LED</span>
-                <span class="mat-chip">⚡ 1 Resistencia 220Ω</span>
-                <span class="mat-chip">🔗 2 Cables Jumper</span>
-              </div>
-              <div class="content-box">
-                <h4>Conexión en Protoboard:</h4>
-                <ul>
-                  <li>Conecta el <strong>Pin Digital 13</strong> de Arduino a la pata larga (<strong>Ánodo / +</strong>) del LED.</li>
-                  <li>Conecta la pata corta (<strong>Cátodo / -</strong>) a un extremo de la <strong>resistencia de 220Ω</strong>.</li>
-                  <li>Lleva el otro extremo de la resistencia al pin <strong>GND</strong> del Arduino.</li>
-                </ul>
-              </div>
-              <div class="code-card">
-                <div class="code-header">
-                  <span>faro_emergencia_blink.ino (C++)</span>
-                  <button type="button" class="btn-copy-code" onclick="copyCodeBlock(this)">📋 Copiar código</button>
-                </div>
-                <pre><code>void setup() {
-  pinMode(13, OUTPUT); // Configura el Pin 13 como salida de energía
-}
 
-void loop() {
-  digitalWrite(13, HIGH); // Envía 5V (Enciende el LED)
-  delay(1000);            // Espera 1000 milisegundos (1 segundo)
-  digitalWrite(13, LOW);  // Envía 0V (Apaga el LED)
-  delay(1000);            // Espera 1 segundo
-}</code></pre>
-              </div>
-            `
-          },
-          reflection: {
-            title: "6. Pregunta de Reflexión: Aplicación en la Vida Real",
-            tag: "Ingeniería Vial e Industrial",
-            html: `
-              <div class="content-box reflection">
-                <h4>De un LED en protoboard a la seguridad ciudadana</h4>
-                <p><strong>Pregunta guía:</strong> El proyecto <em>Blink</em> es la base de la señalización vial e industrial. Si cambiaras <code>delay(1000)</code> por <code>delay(100)</code> (un destello 10 veces más rápido), ¿en qué situación real usarías esa frecuencia para alertar sobre un peligro inmediato?</p>
-              </div>
-            `
-          }
-        }
-      },
-      2: {
-        locked: false,
-        badge: "Módulo 1 · Semana 2 (Demo Activa · Proyecto Periodo 1)",
-        title: "Secuencias y Lógica C++: El Semáforo Vial Inteligente",
-        objective: "Manipular múltiples pines digitales simultáneamente en la protoboard y programar secuencias de tiempo sincronizadas en C++.",
-        steps: {
-          intro: {
-            title: "1. Introducción y Contextualización",
-            tag: "Automatización Urbana",
-            html: `
-              <div class="content-box">
-                <h4>Coordinando múltiples señales en tiempo real</h4>
-                <p>En la automatización industrial y el control de tráfico urbano, los sistemas deben coordinar decenas de luces y actuadores en perfecta armonía. En esta semana construirás un <strong>Semáforo Vial Automático</strong> completo.</p>
-              </div>
-            `
-          },
-          reading: {
-            title: "2. Lectura Breve STEM: Sincronización y Secuencias",
-            tag: "Control Secuencial",
-            html: `
-              <div class="content-box">
-                <h4>El orden estricto de las instrucciones</h4>
-                <p>Una <strong>secuencia</strong> es una serie de acciones que se ejecutan una tras otra respetando tiempos definidos. En Arduino, cuando activas un pin con <code>digitalWrite(12, HIGH)</code>, esa salida permanecerá encendida indefinidamente hasta que el programa envíe la orden explícita <code>digitalWrite(12, LOW)</code>.</p>
-              </div>
-            `
-          },
-          quiz: {
-            title: "3. Preguntas de Comprensión",
-            tag: "Autoevaluación Rápida",
-            questions: [
-              {
-                q: "1. ¿Qué es una secuencia en el control de procesos automáticos?",
-                options: ["Una serie de instrucciones que ocurren una tras otra en un orden estricto de tiempo", "Encender todos los cables al azar", "Un sensor de sonido"],
-                correct: 0,
-                explanation: "¡Correcto! Las secuencias garantizan que cada fase ocurra en el momento exacto."
-              },
-              {
-                q: "2. Si enciendes un LED con digitalWrite(10, HIGH);, ¿cómo lo apagas más adelante en el código?",
-                options: ["Se apaga automáticamente solo", "Ejecutando digitalWrite(10, LOW);", "Reiniciando el computador"],
-                correct: 1,
-                explanation: "¡Exacto! Arduino mantiene el estado de cada pin hasta que reciba una nueva instrucción."
-              },
-              {
-                q: "3. ¿Por qué es crítico calcular con precisión los tiempos de espera (delay) en un semáforo?",
-                options: ["Para garantizar transiciones seguras entre avanzar, precaución y detenerse", "Para reducir el tamaño del cable USB", "No influye en el funcionamiento"],
-                correct: 0,
-                explanation: "¡Muy bien! Una sincronización adecuada evita conflictos en las intersecciones viales."
-              }
-            ]
-          },
-          unplugged: {
-            title: "4. Tarea Desconectada: Diagrama de Tiempos del Semáforo",
-            tag: "Sin Computador · Tabla de Estados",
-            html: `
-              <div class="content-box unplugged">
-                <h4>Misión: Tabla de verdad antes del cableado</h4>
-                <p>Analiza y completa el estado lógico (<strong>ON</strong> / <strong>OFF</strong>) de cada luz durante las 3 fases del ciclo vial:</p>
-                <table class="editorial-table">
-                  <thead>
-                    <tr>
-                      <th>Fase de Tráfico</th>
-                      <th>Duración</th>
-                      <th>LED Rojo (Pin 12)</th>
-                      <th>LED Amarillo (Pin 11)</th>
-                      <th>LED Verde (Pin 10)</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>Fase 1: Avanzar</strong></td>
-                      <td>4000 ms (4 s)</td>
-                      <td>OFF</td>
-                      <td>OFF</td>
-                      <td><strong>ON</strong></td>
-                    </tr>
-                    <tr>
-                      <td><strong>Fase 2: Precaución</strong></td>
-                      <td>1500 ms (1.5 s)</td>
-                      <td>OFF</td>
-                      <td><strong>ON</strong></td>
-                      <td>OFF</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Fase 3: Detenerse</strong></td>
-                      <td>4000 ms (4 s)</td>
-                      <td><strong>ON</strong></td>
-                      <td>OFF</td>
-                      <td>OFF</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            `
-          },
-          project: {
-            title: "5. Proyecto Práctico 2: El Semáforo Urbano Automático",
-            tag: "Montaje + Código C++",
-            html: `
-              <p><strong>El Reto:</strong> Conectar 3 LEDs (Rojo, Amarillo y Verde) en la protoboard y programar el ciclo completo de tránsito en C++.</p>
-              <div class="materials-strip">
-                <span class="mat-chip">🔌 Arduino UNO + Cable USB</span>
-                <span class="mat-chip">🎛️ Protoboard</span>
-                <span class="mat-chip">🚦 3 LEDs (Rojo, Amarillo, Verde)</span>
-                <span class="mat-chip">⚡ 3 Resistencias 220Ω</span>
-                <span class="mat-chip">🔗 4 Cables Jumper</span>
-              </div>
-              <div class="content-box">
-                <h4>Conexión en Protoboard:</h4>
-                <ul>
-                  <li>Conecta los cátodos (patas cortas) de los 3 LEDs al riel negativo (-) de la protoboard y llévalo a <strong>GND</strong> mediante sus resistencias de 220Ω.</li>
-                  <li><strong>LED Rojo (Ánodo):</strong> Pin Digital <strong>12</strong>.</li>
-                  <li><strong>LED Amarillo (Ánodo):</strong> Pin Digital <strong>11</strong>.</li>
-                  <li><strong>LED Verde (Ánodo):</strong> Pin Digital <strong>10</strong>.</li>
-                </ul>
-              </div>
-              <div class="code-card">
-                <div class="code-header">
-                  <span>semaforo_urbano.ino (C++)</span>
-                  <button type="button" class="btn-copy-code" onclick="copyCodeBlock(this)">📋 Copiar código</button>
-                </div>
-                <pre><code>void setup() {
-  // Configuración de los 3 pines como salidas de energía
-  pinMode(12, OUTPUT); // Rojo
-  pinMode(11, OUTPUT); // Amarillo
-  pinMode(10, OUTPUT); // Verde
-}
+    /* =========================================================================
+       CONTROLES DE TEMA, AUDIO, ÍNDICE Y NAVEGACIÓN
+       ========================================================================= */
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('sound-icon').textContent = soundEnabled ? '🔊' : '🔇';
+      document.getElementById('sound-label').textContent = soundEnabled ? 'Audio' : 'Mudo';
+      if (soundEnabled) playPop();
+    }
 
-void loop() {
-  // FASE 1: VERDE (Avanzar)
-  digitalWrite(10, HIGH);
-  digitalWrite(11, LOW);
-  digitalWrite(12, LOW);
-  delay(4000);
+    function toggleTheme() {
+      isDark = !isDark;
+      document.documentElement.classList.toggle('dark', isDark);
+      document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+      document.getElementById('theme-label').textContent = isDark ? 'Día' : 'Noche';
+      savePwaState();
+      playPop();
+    }
 
-  // FASE 2: AMARILLO (Precaución)
-  digitalWrite(10, LOW);
-  digitalWrite(11, HIGH);
-  digitalWrite(12, LOW);
-  delay(1500);
+    function toggleDrawer() {
+      const drawer = document.getElementById('index-drawer');
+      drawer.classList.toggle('open');
+      playPop();
+    }
 
-  // FASE 3: ROJO (Detenerse)
-  digitalWrite(10, LOW);
-  digitalWrite(11, LOW);
-  digitalWrite(12, HIGH);
-  delay(4000);
-}</code></pre>
-              </div>
-            `
-          },
-          reflection: {
-            title: "6. Pregunta de Reflexión: Aplicación en la Vida Real",
-            tag: "Seguridad y Simulación",
-            html: `
-              <div class="content-box reflection">
-                <h4>Validación de sistemas críticos</h4>
-                <p><strong>Pregunta guía:</strong> Imagina que ocurre un error en el código de un semáforo real y el LED Verde y el LED Rojo se encienden al mismo tiempo en el mismo carril. ¿Qué riesgos provocaría en la ciudad y por qué los ingenieros validan primero sus algoritmos en simuladores?</p>
-              </div>
-            `
-          }
-        }
-      },
-      3: {
-        locked: true,
-        badge: "Módulo 2 · Semana 3 (Contenido Licenciado)",
-        title: "Ojos Robóticos: El Sensor Ultrasónico HC-SR04 y la Ecolocalización",
-        projectPreview: "Proyecto Práctico 3: El Telémetro Digital (Medición en centímetros y telemetría en Monitor Serie)",
-        summary: "Los estudiantes aplican principios de física del sonido (343 m/s) y programación de pulsos Trig/Echo para medir distancias reales sin contacto físico."
+    function goToPage(num) {
+      if (num < 1) num = 1;
+      if (num > TOTAL_PAGES) num = 1;
+      currentPage = num;
+      savePwaState();
+      playPop();
+      renderBook();
+      const drawer = document.getElementById('index-drawer');
+      if (drawer.classList.contains('open')) drawer.classList.remove('open');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function prevPage() {
+      if (currentPage > 1) goToPage(currentPage - 1);
+    }
+
+    function nextPage() {
+      if (currentPage < TOTAL_PAGES) {
+        goToPage(currentPage + 1);
+      } else {
+        goToPage(1);
       }
     }
-  }
-};
 
-const STEP_ORDER = ["intro", "reading", "quiz", "unplugged", "project", "reflection"];
-const STEP_LABELS = {
-  intro: "Introducción",
-  reading: "Lectura STEM",
-  quiz: "Comprensión",
-  unplugged: "Desconectada",
-  project: "Proyecto",
-  reflection: "Reflexión"
-};
-
-let state = {
-  path: "microbit",
-  week: 1,
-  step: "intro",
-  showAllSteps: false,
-  completedSteps: JSON.parse(localStorage.getItem("techkids_demo_completed") || "{}")
-};
-
-function saveCompleted() {
-  localStorage.setItem("techkids_demo_completed", JSON.stringify(state.completedSteps));
-}
-
-function getStepKey(path, week, step) {
-  return `${path}_w${week}_${step}`;
-}
-
-function selectPath(pathId) {
-  state.path = pathId;
-  state.week = 1;
-  state.step = "intro";
-  renderApp();
-}
-
-function selectWeek(weekNum) {
-  state.week = weekNum;
-  state.step = "intro";
-  renderApp();
-}
-
-function selectStep(stepId) {
-  state.step = stepId;
-  renderApp();
-}
-
-function setViewMode(showAll) {
-  state.showAllSteps = showAll;
-  renderApp();
-}
-
-function toggleStepComplete(stepId) {
-  const key = getStepKey(state.path, state.week, stepId);
-  state.completedSteps[key] = !state.completedSteps[key];
-  saveCompleted();
-  renderApp();
-}
-
-function answerQuiz(qIndex, optIndex) {
-  const weekData = CURRICULUM_DATA[state.path].weeks[state.week];
-  const question = weekData.steps.quiz.questions[qIndex];
-  const card = document.getElementById(`quiz-card-${qIndex}`);
-  if (!card) return;
-
-  const buttons = card.querySelectorAll(".quiz-opt-btn");
-  buttons.forEach((btn, idx) => {
-    btn.classList.remove("correct", "wrong");
-    if (idx === question.correct) {
-      btn.classList.add("correct");
-    } else if (idx === optIndex) {
-      btn.classList.add("wrong");
+    function toggleBadge(id, ev) {
+      const idx = unlockedBadges.indexOf(id);
+      if (idx === -1) {
+        unlockedBadges.push(id);
+        playWin();
+        if (ev) burstConfetti(ev.clientX || window.innerWidth / 2, ev.clientY || 260);
+      } else {
+        unlockedBadges.splice(idx, 1);
+        playPop();
+      }
+      try {
+        localStorage.setItem('tk_badges_v2', JSON.stringify(unlockedBadges));
+      } catch (e) {}
+      renderBook();
     }
-  });
 
-  const fb = card.querySelector(".quiz-feedback");
-  if (optIndex === question.correct) {
-    fb.style.color = "#15803D";
-    fb.textContent = question.explanation;
-  } else {
-    fb.style.color = "#B91C1C";
-    fb.textContent = "Revisa la Lectura Breve STEM en el Paso 2 e inténtalo de nuevo. La respuesta correcta quedó resaltada en verde.";
-  }
-}
-
-function copyCodeBlock(btn) {
-  const pre = btn.closest(".code-card").querySelector("pre");
-  if (!pre) return;
-  navigator.clipboard.writeText(pre.innerText).then(() => {
-    const original = btn.textContent;
-    btn.textContent = "✅ ¡Código copiado!";
-    setTimeout(() => {
-      btn.textContent = original;
-    }, 2000);
-  });
-}
-
-function buildQuizHTML(questions) {
-  return questions.map((item, idx) => `
-    <div class="quiz-item" id="quiz-card-${idx}">
-      <div class="quiz-question">${item.q}</div>
-      <div class="quiz-options">
-        ${item.options.map((opt, oIdx) => `
-          <button type="button" class="quiz-opt-btn" onclick="answerQuiz(${idx}, ${oIdx})">${opt}</button>
-        `).join("")}
-      </div>
-      <div class="quiz-feedback" aria-live="polite"></div>
-    </div>
-  `).join("");
-}
-
-function renderLockedWeek(pathObj, weekObj) {
-  const waMessage = encodeURIComponent(
-    `Hola Profe Carlos, revisé el Libro Web Demo de Tech Kids (${pathObj.name}) y deseo conocer la propuesta institucional completa para mi colegio.`
-  );
-  return `
-    <div class="locked-screen">
-      <div class="lock-circle" aria-hidden="true">🔒</div>
-      <span class="lesson-tag">${weekObj.badge}</span>
-      <h3>Semana 3 Disponible en la Licencia Institucional</h3>
-      <p style="max-width:620px;margin:0 auto;color:#475569;">
-        Esta muestra interactiva incluye las <strong>Semanas 1 y 2 completas</strong> de ambos trayectos. A partir de la Semana 3 se desbloquea el currículo anual completo con sensores avanzados y proyectos integradores.
-      </p>
-      <div class="locked-preview-box">
-        <h4>Vista previa de la Semana 3 · ${pathObj.name}</h4>
-        <p style="font-weight:800;color:#0F2342;font-size:1.05rem;margin-bottom:0.35rem;">${weekObj.title}</p>
-        <p style="font-size:0.93rem;color:#475569;margin-bottom:0.5rem;"><strong>${weekObj.projectPreview}</strong></p>
-        <p style="font-size:0.9rem;color:#475569;">${weekObj.summary}</p>
-        <div class="locked-benefits">
-          <div>✅ Malla curricular 1° a 9° grado (MEN)</div>
-          <div>✅ Kits reutilizables Arduino y Micro:bit</div>
-          <div>✅ Plataforma PWA 100% Offline en aula</div>
-          <div>✅ Capacitación y soporte docente</div>
-        </div>
-      </div>
-      <a href="https://wa.me/573016779909?text=${waMessage}" target="_blank" rel="noopener noreferrer" class="cta-whatsapp-btn">
-        📲 Solicitar Propuesta y Cotización Institucional
-      </a>
-    </div>
-  `;
-}
-
-function renderApp() {
-  const pathObj = CURRICULUM_DATA[state.path];
-  const weekObj = pathObj.weeks[state.week];
-
-  // Actualizar botones de camino
-  document.getElementById("btn-path-microbit").classList.toggle("active", state.path === "microbit");
-  document.getElementById("btn-path-arduino").classList.toggle("active", state.path === "arduino");
-
-  // Actualizar pestañas de semana
-  [1, 2, 3].forEach((w) => {
-    const tab = document.getElementById(`week-tab-${w}`);
-    if (tab) {
-      tab.classList.toggle("active", state.week === w && !pathObj.weeks[w].locked);
-      if (w === 3) {
-        tab.classList.toggle("active", state.week === 3);
+    function copyUrlOffline() {
+      const urlText = 'https://elprofecarlos13.github.io/webelprofecarlos/techkids/';
+      const statusEl = document.getElementById('copy-status-msg');
+      try {
+        const tempInput = document.createElement('input');
+        tempInput.value = urlText;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        tempInput.remove();
+        playWin();
+        if (statusEl) {
+          statusEl.textContent = '✅ Enlace copiado al portapapeles';
+          setTimeout(() => { statusEl.textContent = ''; }, 3000);
+        }
+      } catch (e) {
+        if (statusEl) statusEl.textContent = urlText;
       }
     }
-  });
 
-  // Calcular progreso de la semana actual (si no está bloqueada)
-  let completedCount = 0;
-  STEP_ORDER.forEach((s) => {
-    if (state.completedSteps[getStepKey(state.path, state.week, s)]) {
-      completedCount++;
+    /* =========================================================================
+       SIMULADORES INTERACTIVOS (PÁGINA 7)
+       ========================================================================= */
+    function stopLabTimers() {
+      if (mbHeartbeatTimer) {
+        clearInterval(mbHeartbeatTimer);
+        mbHeartbeatTimer = null;
+      }
+      if (arduinoTimer) {
+        clearInterval(arduinoTimer);
+        arduinoTimer = null;
+      }
     }
-  });
-  const progressPill = document.getElementById("week-progress-pill");
-  if (weekObj.locked) {
-    progressPill.textContent = "🔒 Módulo Institucional";
-  } else {
-    progressPill.textContent = `Progreso: ${completedCount}/6 pasos completados`;
-  }
 
-  const lessonShell = document.getElementById("lesson-shell");
+    function startLabTimers() {
+      stopLabTimers();
+      if (currentPage !== 7) return;
 
-  if (weekObj.locked) {
-    lessonShell.innerHTML = renderLockedWeek(pathObj, weekObj);
-    return;
-  }
+      if (mbMode === 'heart') {
+        mbHeartbeatTimer = setInterval(() => {
+          mbBeatBig = !mbBeatBig;
+          updateMbDom();
+        }, 650);
+      }
 
-  const currentIdx = STEP_ORDER.indexOf(state.step);
+      if (arduinoBlinkActive) {
+        arduinoTimer = setInterval(() => {
+          arduinoLedOn = !arduinoLedOn;
+          updateArduinoDom();
+        }, 600);
+      }
+    }
 
-  lessonShell.innerHTML = `
-    <div class="lesson-header">
-      <div>
-        <span class="lesson-tag">${pathObj.name} · ${weekObj.badge}</span>
-        <h2>${weekObj.title}</h2>
-        <p class="lesson-objective"><strong>Objetivo de aprendizaje:</strong> ${weekObj.objective}</p>
-      </div>
-      <div class="view-mode-toggle" role="group" aria-label="Modo de visualización">
-        <button type="button" class="mode-btn ${!state.showAllSteps ? "active" : ""}" onclick="setViewMode(false)">Paso a paso</button>
-        <button type="button" class="mode-btn ${state.showAllSteps ? "active" : ""}" onclick="setViewMode(true)">Vista completa</button>
-      </div>
-    </div>
+    function getActiveMbGrid() {
+      if (mbMode === 'heart') return mbBeatBig ? MB_PATTERNS.heartBig : MB_PATTERNS.heartSmall;
+      if (mbMode === 'smile') return MB_PATTERNS.smile;
+      if (mbMode === 'star') return MB_PATTERNS.star;
+      return mbCustomGrid;
+    }
 
-    ${!state.showAllSteps ? `
-      <div class="steps-nav" role="tablist">
-        ${STEP_ORDER.map((stepKey, idx) => {
-          const isDone = state.completedSteps[getStepKey(state.path, state.week, stepKey)];
-          return `
-            <button type="button" role="tab" aria-selected="${state.step === stepKey}"
-              class="step-nav-btn ${state.step === stepKey ? "active" : ""}"
-              onclick="selectStep('${stepKey}')">
-              <span class="step-num">Paso ${idx + 1} ${isDone ? "✓" : ""}</span>
-              <span class="step-label">${STEP_LABELS[stepKey]}</span>
+    function updateMbDom() {
+      const grid = getActiveMbGrid();
+      const cells = document.querySelectorAll('.mb-led');
+      cells.forEach((cell, i) => {
+        cell.classList.toggle('on', grid[i] === 1);
+      });
+    }
+
+    function setMbPreset(mode) {
+      mbMode = mode;
+      if (mode === 'clear') {
+        mbCustomGrid = new Array(25).fill(0);
+        mbMode = 'custom';
+      }
+      playPop();
+      updateMbDom();
+      startLabTimers();
+    }
+
+    function toggleMbLed(idx) {
+      if (mbMode !== 'custom') {
+        mbCustomGrid = [...getActiveMbGrid()];
+        mbMode = 'custom';
+      }
+      mbCustomGrid[idx] = mbCustomGrid[idx] ? 0 : 1;
+      playPop();
+      updateMbDom();
+      startLabTimers();
+    }
+
+    function updateArduinoDom() {
+      const bulb = document.getElementById('ar-sim-led');
+      const stateTxt = document.getElementById('ar-sim-state');
+      if (!bulb || !stateTxt) return;
+      if (arduinoLedOn) {
+        bulb.style.background = '#EF4444';
+        bulb.style.boxShadow = '0 0 22px #EF4444, 0 0 40px rgba(239,68,68,0.8)';
+        stateTxt.textContent = 'HIGH (5V • Encendido)';
+      } else {
+        bulb.style.background = '#450A0A';
+        bulb.style.boxShadow = 'none';
+        stateTxt.textContent = 'LOW (0V • Apagado)';
+      }
+    }
+
+    function toggleArduinoLed() {
+      arduinoBlinkActive = !arduinoBlinkActive;
+      playPop();
+      const btn = document.getElementById('ar-toggle-btn');
+      if (btn) btn.textContent = arduinoBlinkActive ? '⏸️ Pausar Faro' : '▶️ Encender Faro';
+      startLabTimers();
+    }
+
+    function checkQuiz(choice) {
+      if (choice === 1) {
+        quizFeedback = '✅ ¡Correcto! La resistencia de 220 Ω limita la corriente eléctrica para proteger el LED.';
+        playWin();
+        burstConfetti(window.innerWidth / 2, window.innerHeight / 2);
+      } else {
+        quizFeedback = '💡 Pista: Recuerda la Regla de Oro #3 del laboratorio sobre el cuidado de los LEDs.';
+        playPop();
+      }
+      const box = document.getElementById('quiz-feedback-box');
+      if (box) box.textContent = quizFeedback;
+    }
+
+    /* =========================================================================
+       RENDERIZADO DE LAS 7 PÁGINAS DEL LIBRO INTERACTIVO
+       ========================================================================= */
+    function renderPage1() {
+      return `
+        <section class="cover-sheet" aria-label="Portada Oficial Tech Kids">
+          <div class="cover-top">
+            <span class="kicker-pill">KUARZO COLOMBIA • INICIATIVA EDTECH</span>
+            <span class="edition-pill">EDICIÓN 2026–2027 • 100% OFFLINE</span>
+          </div>
+
+          <div class="cover-center">
+            <button type="button" class="hero-emblem-btn" onclick="playWin(); burstConfetti(window.innerWidth/2, 220);" title="Toca el emblema Tech Kids">
+              <div class="hero-emblem-circle">
+                <img class="logo-tech-kids" src="" alt="Logotipo Oficial Tech Kids" width="280" height="280">
+              </div>
+              <span class="tap-hint">✨ Toca el emblema o desliza para explorar</span>
             </button>
-          `;
-        }).join("")}
-      </div>
-    ` : ""}
 
-    <div class="steps-body ${state.showAllSteps ? "show-all" : ""}">
-      ${STEP_ORDER.map((stepKey) => {
-        const sData = weekObj.steps[stepKey];
-        const isDone = !!state.completedSteps[getStepKey(state.path, state.week, stepKey)];
-        const bodyContent = stepKey === "quiz" ? buildQuizHTML(sData.questions) : sData.html;
-        return `
-          <article class="step-panel ${state.step === stepKey ? "active" : ""}" id="panel-${stepKey}">
-            <div class="step-header-row">
-              <h3 class="step-title">
-                ${sData.title}
-                <span class="step-badge-pill">${sData.tag}</span>
-              </h3>
-              <button type="button" class="btn-complete-step ${isDone ? "done" : ""}" onclick="toggleStepComplete('${stepKey}')">
-                ${isDone ? "✅ Paso completado" : "⬜ Marcar como visto"}
+            <h1 class="cover-h1">
+              Libro de Proyectos &amp; Retos de <span>Robótica e IA</span>
+            </h1>
+            <p class="cover-lead">
+              De consumidores de pantallas a creadores de tecnología real en el aula. Guía escolar reutilizable diseñada para colegios urbanos y rurales sin depender de internet continuo.
+            </p>
+
+            <div class="cover-tracks">
+              <button type="button" class="track-card" onclick="kitFilter='microbit'; savePwaState(); goToPage(5);">
+                <div class="track-icon">📟</div>
+                <div>
+                  <div style="font-size:0.72rem;font-weight:800;color:var(--tk-cyan);letter-spacing:0.04em;">TRAYECTO 1 • 7 A 10 AÑOS</div>
+                  <div style="font-family:var(--font-display);font-weight:800;font-size:1.05rem;">BBC Micro:bit</div>
+                  <div style="font-size:0.78rem;color:#BAE6FD;">Jóvenes Inventores • Bloques MakeCode</div>
+                </div>
+              </button>
+
+              <button type="button" class="track-card orange" onclick="kitFilter='arduino'; savePwaState(); goToPage(5);">
+                <div class="track-icon">🤖</div>
+                <div>
+                  <div style="font-size:0.72rem;font-weight:800;color:var(--tk-gold);letter-spacing:0.04em;">TRAYECTO 2 • 10 A 13 AÑOS</div>
+                  <div style="font-family:var(--font-display);font-weight:800;font-size:1.05rem;">Arduino UNO</div>
+                  <div style="font-size:0.78rem;color:#FDE68A;">Creadores Tecnológicos • Circuitos y C++</div>
+                </div>
               </button>
             </div>
-            ${bodyContent}
-          </article>
-        `;
-      }).join("")}
 
-      ${!state.showAllSteps ? `
-        <div class="step-footer-nav">
-          <button type="button" class="btn-nav-step" ${currentIdx === 0 ? "disabled" : ""}
-            onclick="selectStep('${STEP_ORDER[Math.max(0, currentIdx - 1)]}')">
-            ← Paso anterior
+            <button type="button" class="btn-arcade" onclick="goToPage(2)">
+              <span>🚀</span>
+              <span>¡Abrir Libro Interactivo!</span>
+            </button>
+          </div>
+
+          <!-- Esquina Inferior Izquierda con Logo Personal EL PROFE CARLOS -->
+          <div class="cover-bottom-brand">
+            <div class="author-badge-card">
+              <div class="profe-circle-frame author-logo-box">
+                <img class="logo-profe-carlos" src="" alt="Logotipo Personal El Profe Carlos" width="84" height="84">
+              </div>
+              <div>
+                <span class="author-role-tag">Autor y Director Pedagógico</span>
+                <div class="author-name">El Profe Carlos</div>
+                <div class="author-meta">Carlos Simancas Alies • <span>Kuarzo Colombia</span></div>
+                <div class="author-city">Cartagena de Indias, Bolívar, Colombia</div>
+              </div>
+            </div>
+
+            <div class="cover-quick-pills">
+              <button type="button" class="quick-jump-pill" onclick="goToPage(2)">📘 Bloque 0 (Págs. 1–6)</button>
+              <button type="button" class="quick-jump-pill gold" onclick="goToPage(7)">🎮 + Mini-Taller Semana 1</button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderPage2() {
+      return `
+        <section class="page-sheet">
+          <div class="page-header">
+            <span class="page-tag">PÁGINA 2 • CRÉDITOS Y ARQUITECTURA EDITORIAL</span>
+            <span class="page-subtitle-meta">Bloque 0 • Pórtico Pedagógico</span>
+          </div>
+
+          <div class="double-spread">
+            <div>
+              <h2 class="page-h2">Compromiso <span class="accent-emerald">Cero Papel Innecesario</span></h2>
+              <p style="margin-top:0.5rem;font-size:0.9rem;color:var(--text-muted);">
+                Retomando la filosofía ambiental de <strong>Kuarzo Colombia</strong>, este libro funciona como una <strong>Guía Maestra Reutilizable</strong> para colegios y familias.
+              </p>
+
+              <div class="info-card eco" style="margin-top:0.9rem;">
+                <h3>🌱 ¿Cómo cuidamos este ejemplar?</h3>
+                <ul>
+                  <li><strong>No rayes ni recortes el libro:</strong> Así decenas de estudiantes podrán aprender con él durante varios años escolares.</li>
+                  <li><strong>Usa tu <em>Libreta del Inventor</em>:</strong> Todos los retos desconectados (<em>Unplugged</em>), planos y tablas se resuelven en tu cuaderno o en esta App Web.</li>
+                </ul>
+              </div>
+
+              <div class="info-card" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.85rem;">
+                <div class="profe-circle-frame" style="width:54px;height:54px;">
+                  <img class="logo-profe-carlos" src="" alt="El Profe Carlos" width="54" height="54">
+                </div>
+                <div style="font-size:0.82rem;">
+                  <p><strong>Obra:</strong> Tech Kids 2026–2027: Libro de Proyectos y Retos</p>
+                  <p><strong>Autor:</strong> Carlos Simancas Alies (<em>El Profe Carlos</em>)</p>
+                  <p><strong>Edición:</strong> Cartagena de Indias, Bolívar, Colombia</p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="page-h2">Mapa de <span class="accent-orange">60 Páginas</span></h2>
+              <div style="display:flex;flex-direction:column;gap:0.65rem;margin-top:0.85rem;">
+                <div class="info-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <strong>📘 Bloque 0: Pórtico y Aula Offline</strong>
+                    <span class="page-tag">Págs. 1–6</span>
+                  </div>
+                  <p style="margin-top:0.25rem;color:var(--text-muted);">Portada, créditos Cero Papel, bienvenida, guía Maker Rural, inventario del kit y seguridad.</p>
+                </div>
+
+                <div class="info-card" style="border-color:rgba(255,133,0,0.6);">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <strong>📟 Trayecto 1: BBC Micro:bit (7–10 años)</strong>
+                    <span class="page-tag">Págs. 7–31</span>
+                  </div>
+                  <p style="margin-top:0.25rem;color:var(--text-muted);">8 Semanas de lógica visual, matriz LED, variables, acelerómetro, radio y mascota Bit-Pet.</p>
+                </div>
+
+                <div class="info-card" style="border-color:rgba(0,229,255,0.6);">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <strong>🤖 Trayecto 2: Arduino UNO (10–13 años)</strong>
+                    <span class="page-tag">Págs. 32–56</span>
+                  </div>
+                  <p style="margin-top:0.25rem;color:var(--text-muted);">8 Semanas de electrónica real en protoboard, código C++, sensor ultrasónico HC-SR04 y buzzer.</p>
+                </div>
+
+                <div class="info-card navy-box">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <strong>🎓 Cierre, Depuración Offline y Diploma</strong>
+                    <span style="color:var(--tk-gold);font-family:var(--font-tech);font-weight:800;font-size:0.78rem;">Págs. 57–60</span>
+                  </div>
+                  <p style="margin-top:0.25rem;color:#BAE6FD;">Manual de solución de fallas sin internet, glosario STEM, rúbrica docente y certificado.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderPage3() {
+      return `
+        <section class="page-sheet">
+          <div class="page-header">
+            <span class="page-tag">PÁGINA 3 • CARTA DE BIENVENIDA</span>
+            <span class="page-subtitle-meta">De El Profe Carlos para Estudiantes y Docentes</span>
+          </div>
+
+          <div class="double-spread">
+            <div>
+              <div style="display:flex;align-items:center;gap:0.9rem;margin-top:0.75rem;">
+                <div class="profe-circle-frame" style="width:74px;height:74px;">
+                  <img class="logo-profe-carlos" src="" alt="El Profe Carlos" width="74" height="74">
+                </div>
+                <div>
+                  <h2 class="page-h2" style="margin-top:0;">¡Bienvenido al mundo de los <span class="accent-orange">creadores</span>!</h2>
+                </div>
+              </div>
+
+              <div class="info-card" style="margin-top:0.95rem;">
+                <h3>👦👧 Querido estudiante:</h3>
+                <p>
+                  ¿Alguna vez te has preguntado cómo sabe un semáforo cuándo cambiar de color, cómo un carro detecta que está cerca de una pared al dar reversa o cómo un reloj cuenta tus pasos? Detrás de cada invento hay personas curiosas como tú que aprendieron a darle instrucciones precisas a pequeños cerebros electrónicos.
+                </p>
+              </div>
+
+              <div class="info-card" style="margin-top:0.85rem;">
+                <h3>👩‍🏫👨‍🏫 Estimado docente y directivo:</h3>
+                <p>
+                  <strong>Tech Kids 2026–2027</strong> nace en las aulas de Cartagena y Bolívar con una convicción clara: la brecha digital se cierra con metodologías estructuradas, hardware accesible y herramientas ligeras que funcionen sin depender de internet de alta velocidad.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="page-h2">Secuencia Pedagógica de <span class="accent-cyan">6 Pasos</span></h2>
+              <p style="margin-top:0.4rem;font-size:0.86rem;color:var(--text-muted);">
+                Cada unidad semanal (3 páginas en el libro impreso) sigue este ciclo de aprendizaje activo:
+              </p>
+
+              <div style="display:grid;grid-template-columns:1fr;gap:0.55rem;margin-top:0.8rem;">
+                <div class="info-card" style="padding:0.7rem 0.95rem;"><strong>1. Contextualización:</strong> El reto semanal y qué vas a construir.</div>
+                <div class="info-card" style="padding:0.7rem 0.95rem;"><strong>2. Lectura Breve STEM:</strong> Ciencia y tecnología con ejemplos cotidianos.</div>
+                <div class="info-card" style="padding:0.7rem 0.95rem;"><strong>3. Comprensión Rápida:</strong> 3 preguntas clave para debatir en grupo.</div>
+                <div class="info-card eco" style="padding:0.7rem 0.95rem;"><strong>4. Tarea Desconectada (Unplugged):</strong> Lógica y planos en libreta sin PC.</div>
+                <div class="info-card" style="padding:0.7rem 0.95rem;"><strong>5. Proyecto Práctico:</strong> Programación en MakeCode o C++ en protoboard.</div>
+                <div class="info-card" style="padding:0.7rem 0.95rem;"><strong>6. Reflexión Real:</strong> Aplicación del prototipo en tu hogar o comunidad.</div>
+              </div>
+
+              <div class="info-card navy-box" style="margin-top:0.85rem;display:flex;align-items:center;gap:0.8rem;">
+                <div class="profe-circle-frame" style="width:50px;height:50px;">
+                  <img class="logo-profe-carlos" src="" alt="Firma El Profe Carlos" width="50" height="50">
+                </div>
+                <div style="font-size:0.82rem;">
+                  <p style="font-weight:800;color:var(--tk-gold);">— Carlos Simancas Alies (El Profe Carlos)</p>
+                  <p style="color:#BAE6FD;">Docente de Robótica e Informática • Desarrollador Full Stack</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderPage4() {
+      return `
+        <section class="page-sheet">
+          <div class="page-header">
+            <span class="page-tag">PÁGINA 4 • ECOSISTEMA HÍBRIDO MAKER RURAL</span>
+            <span class="page-subtitle-meta">Aprender Robótica sin Internet Continuo</span>
+          </div>
+
+          <div class="double-spread">
+            <div>
+              <h2 class="page-h2">Arquitectura <span class="accent-cyan">100% Offline</span></h2>
+              <p style="margin-top:0.45rem;font-size:0.88rem;color:var(--text-muted);">
+                Diseñado para escuelas urbanas, corregimientos y hogares con conectividad intermitente:
+              </p>
+
+              <div class="info-card" style="margin-top:0.85rem;">
+                <h3>1. Carga Única en PWA Offline</h3>
+                <p>Al abrir este Libro Web una sola vez desde celular, tablet o PC, queda guardado en caché para usarse sin datos móviles ni Wi-Fi.</p>
+              </div>
+
+              <div class="info-card" style="margin-top:0.75rem;">
+                <h3>2. Editores Locales sin Navegador</h3>
+                <p>Usa <strong>MakeCode Offline</strong> para Micro:bit y <strong>Arduino IDE</strong> instalado localmente para compilar código C++ por cable USB.</p>
+              </div>
+
+              <div class="info-card" style="margin-top:0.75rem;">
+                <h3>3. Dinámica de Rotación (3 Roles por Kit)</h3>
+                <ul>
+                  <li><strong>Rol 1 — Arquitecto Lógico:</strong> Resuelve el reto <em>Unplugged</em> en libreta.</li>
+                  <li><strong>Rol 2 — Ingeniero de Hardware:</strong> Verifica pines y protoboard.</li>
+                  <li><strong>Rol 3 — Programador:</strong> Construye el código y ejecuta pruebas.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="page-h2">Leyenda de <span class="accent-orange">Conectividad</span></h2>
+              <div style="display:flex;flex-direction:column;gap:0.7rem;margin-top:0.85rem;">
+                <div class="info-card">
+                  <strong>📓 Modo Libreta (0% PC / 0% Internet)</strong>
+                  <p style="color:var(--text-muted);margin-top:0.2rem;">Actividad desconectada de algoritmos, tablas de verdad y planos antes de tocar el hardware.</p>
+                </div>
+                <div class="info-card">
+                  <strong>⚡ Modo PWA Offline / Simulador Local</strong>
+                  <p style="color:var(--text-muted);margin-top:0.2rem;">Funciona sin red tras la primera apertura del Libro Web Interactivo.</p>
+                </div>
+                <div class="info-card">
+                  <strong>🔌 Modo Kit Físico + USB</strong>
+                  <p style="color:var(--text-muted);margin-top:0.2rem;">Montaje electrónico real en protoboard y transferencia del programa a la placa.</p>
+                </div>
+              </div>
+
+              <div class="info-card navy-box" style="margin-top:0.95rem;">
+                <h3 style="color:var(--tk-gold);">📲 Enlace Oficial del Libro Web</h3>
+                <p style="font-family:var(--font-tech);font-size:0.76rem;color:var(--tk-cyan);word-break:break-all;margin-top:0.3rem;">
+                  https://elprofecarlos13.github.io/webelprofecarlos/techkids/
+                </p>
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;">
+                  <button type="button" class="mini-btn" style="background:var(--tk-gold);color:var(--tk-navy);" onclick="copyUrlOffline()">
+                    📋 Copiar Enlace Directo
+                  </button>
+                </div>
+                <p id="copy-status-msg" style="font-size:0.75rem;color:#6EE7B7;margin-top:0.45rem;font-weight:700;"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderPage5() {
+      const filtered = kitFilter === 'all'
+        ? KIT_ITEMS
+        : KIT_ITEMS.filter((item) => item.cat === kitFilter);
+
+      return `
+        <section class="page-sheet">
+          <div class="page-header">
+            <span class="page-tag">PÁGINA 5 • INVENTARIO ILUSTRADO DEL KIT</span>
+            <span class="page-subtitle-meta">Explora cada componente de tu caja Tech Kids</span>
+          </div>
+
+          <h2 class="page-h2">Inventario del <span class="accent-orange">Kit Mecatrónico</span></h2>
+
+          <div class="filter-bar">
+            <button type="button" class="filter-btn ${kitFilter === 'all' ? 'active' : ''}" onclick="kitFilter='all'; savePwaState(); playPop(); renderBook();">🧰 Todos (9 piezas)</button>
+            <button type="button" class="filter-btn ${kitFilter === 'microbit' ? 'active' : ''}" onclick="kitFilter='microbit'; savePwaState(); playPop(); renderBook();">📟 Micro:bit (7–10 años)</button>
+            <button type="button" class="filter-btn ${kitFilter === 'arduino' ? 'active' : ''}" onclick="kitFilter='arduino'; savePwaState(); playPop(); renderBook();">🤖 Arduino UNO (10–13 años)</button>
+          </div>
+
+          <div class="grid-3">
+            ${filtered.map((item) => `
+              <article class="info-card">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.45rem;">
+                  <span style="font-size:1.75rem;">${item.icon}</span>
+                  <span class="page-tag">${item.tag}</span>
+                </div>
+                <h3>${item.name}</h3>
+                <p style="color:var(--text-muted);">${item.desc}</p>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderPage6() {
+      const totalUnlocked = unlockedBadges.length;
+      return `
+        <section class="page-sheet">
+          <div class="page-header">
+            <span class="page-tag">PÁGINA 6 • SEGURIDAD Y PASAPORTE DE INSIGNIAS</span>
+            <span class="page-subtitle-meta">Insignias Desbloqueadas: ${totalUnlocked} / 16</span>
+          </div>
+
+          <div class="double-spread">
+            <div>
+              <h2 class="page-h2">🛡️ Las 5 Reglas de Oro del <span class="accent-orange">Laboratorio</span></h2>
+              <div style="display:flex;flex-direction:column;gap:0.6rem;margin-top:0.85rem;">
+                <div class="info-card"><strong>1. Arma primero, conecta después:</strong> Conecta el cable USB únicamente cuando hayas revisado tu circuito en la protoboard.</div>
+                <div class="info-card"><strong>2. Respeta la polaridad de los LEDs:</strong> Pata larga (Ánodo +) al pin digital y pata corta (Cátodo -) hacia resistencia y GND.</div>
+                <div class="info-card"><strong>3. Nunca conectes un LED sin resistencia:</strong> Usa siempre una resistencia de <strong>220 Ω</strong> para limitar la corriente.</div>
+                <div class="info-card"><strong>4. Evita cortocircuitos:</strong> Jamás unas directamente <code>5V</code> con <code>GND</code> ni apoyes las placas sobre metal.</div>
+                <div class="info-card"><strong>5. Orden al finalizar:</strong> Sujeta los cables por su conector plástico y guarda cada pieza en su compartimento.</div>
+              </div>
+
+              <div class="info-card navy-box" style="margin-top:0.9rem;display:flex;align-items:center;gap:0.8rem;">
+                <div class="profe-circle-frame" style="width:50px;height:50px;">
+                  <img class="logo-profe-carlos" src="" alt="El Profe Carlos" width="50" height="50">
+                </div>
+                <div style="font-size:0.8rem;">
+                  <p style="font-weight:800;color:var(--tk-gold);">Portal Institucional para Colegios</p>
+                  <p style="color:#BAE6FD;">elprofecarlos13.github.io/webelprofecarlos/</p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="page-h2">🏆 Pasaporte de <span class="accent-cyan">16 Insignias</span></h2>
+              <p style="font-size:0.84rem;color:var(--text-muted);margin-top:0.35rem;">
+                Toca cada reto que superes para registrar tu progreso offline en este dispositivo:
+              </p>
+
+              <div style="display:flex;flex-direction:column;gap:0.45rem;margin-top:0.75rem;">
+                ${BADGES_LIST.map((row) => {
+                  const idMb = 'mb-' + row.sem;
+                  const idAr = 'ar-' + row.sem;
+                  const onMb = unlockedBadges.includes(idMb);
+                  const onAr = unlockedBadges.includes(idAr);
+                  return `
+                    <div class="badge-row">
+                      <span class="sem-chip">SEM ${row.sem}</span>
+                      <button type="button" class="badge-toggle ${onMb ? 'unlocked-mb' : ''}" onclick="toggleBadge('${idMb}', event)">
+                        <span>${row.mb}</span>
+                        <span>${onMb ? '⭐' : '🔒'}</span>
+                      </button>
+                      <button type="button" class="badge-toggle ${onAr ? 'unlocked-ar' : ''}" onclick="toggleBadge('${idAr}', event)">
+                        <span>${row.ar}</span>
+                        <span>${onAr ? '🏅' : '🔒'}</span>
+                      </button>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderPage7() {
+      const grid = getActiveMbGrid();
+      return `
+        <section class="page-sheet">
+          <div class="page-header">
+            <span class="page-tag">MINI-TALLER SEMANA 1 • LABORATORIO INTERACTIVO</span>
+            <span class="page-subtitle-meta">Prueba ambos trayectos sin salir del navegador</span>
+          </div>
+
+          <div class="double-spread">
+            <div>
+              <h2 class="page-h2">📟 Micro:bit: <span class="accent-orange">Primer Latido Digital</span></h2>
+              <p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.35rem;">
+                Toca cualquier LED de la matriz 5×5 para dibujar tu propio ícono o prueba las animaciones de MakeCode:
+              </p>
+
+              <div style="margin-top:0.85rem;display:flex;flex-direction:column;align-items:center;">
+                <div class="led-board">
+                  <div style="font-family:var(--font-tech);font-size:0.72rem;color:var(--tk-gold);font-weight:800;">BBC MICRO:BIT • MATRIZ 5×5</div>
+                  <div class="led-grid-5x5">
+                    ${grid.map((val, idx) => `
+                      <button type="button" class="mb-led ${val ? 'on' : ''}" onclick="toggleMbLed(${idx})" aria-label="LED ${idx + 1}"></button>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div class="preset-row">
+                  <button type="button" class="mini-btn" style="background:#FF2A4B;color:#FFF;" onclick="setMbPreset('heart')">❤️ Latido</button>
+                  <button type="button" class="mini-btn" style="background:#FFD60A;color:#071A40;" onclick="setMbPreset('smile')">😊 Feliz</button>
+                  <button type="button" class="mini-btn" style="background:#00E5FF;color:#071A40;" onclick="setMbPreset('star')">⭐ Estrella</button>
+                  <button type="button" class="mini-btn" style="background:#CBD5E1;color:#0F172A;" onclick="setMbPreset('clear')">🧹 Limpiar</button>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="page-h2">🤖 Arduino UNO: <span class="accent-cyan">Faro de Emergencia</span></h2>
+              <p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.35rem;">
+                Simulación en tiempo real del Pin Digital 13 enviando pulsos <code>HIGH</code> (5V) y <code>LOW</code> (0V):
+              </p>
+
+              <div class="info-card navy-box" style="margin-top:0.85rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+                <div style="display:flex;align-items:center;gap:0.85rem;">
+                  <div id="ar-sim-led" style="width:36px;height:36px;border-radius:50%;background:#EF4444;box-shadow:0 0 22px #EF4444;border:2px solid #FECACA;transition:all 0.2s;"></div>
+                  <div>
+                    <div style="font-family:var(--font-tech);font-size:0.75rem;color:var(--tk-cyan);">PIN DIGITAL 13 + R 220Ω</div>
+                    <div id="ar-sim-state" style="font-weight:800;font-size:0.9rem;">HIGH (5V • Encendido)</div>
+                  </div>
+                </div>
+                <button type="button" id="ar-toggle-btn" class="mini-btn" style="background:var(--tk-gold);color:var(--tk-navy);" onclick="toggleArduinoLed()">
+                  ⏸️ Pausar Faro
+                </button>
+              </div>
+
+              <div class="info-card" style="margin-top:0.85rem;">
+                <h3>🧠 Reto Rápido de Comprensión</h3>
+                <p style="margin-bottom:0.55rem;">¿Por qué conectamos una resistencia de <strong>220 Ω</strong> en serie con el LED en Arduino UNO?</p>
+                <div style="display:flex;flex-direction:column;gap:0.45rem;">
+                  <button type="button" class="badge-toggle" onclick="checkQuiz(0)">A) Para cambiar el color del LED de rojo a azul</button>
+                  <button type="button" class="badge-toggle" onclick="checkQuiz(1)">B) Para limitar la corriente eléctrica y evitar que el LED se queme</button>
+                  <button type="button" class="badge-toggle" onclick="checkQuiz(2)">C) Para conectar el Arduino a internet por Wi-Fi</button>
+                </div>
+                <p id="quiz-feedback-box" style="margin-top:0.6rem;font-weight:800;font-size:0.84rem;color:var(--tk-orange-dark);">${quizFeedback}</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderBook() {
+      const viewport = document.getElementById('book-viewport');
+      const stage = document.getElementById('book-stage');
+      if (!viewport || !stage) return;
+
+      stage.classList.toggle('spread-active', currentPage > 1);
+
+      let html = '';
+      if (currentPage === 1) html = renderPage1();
+      else if (currentPage === 2) html = renderPage2();
+      else if (currentPage === 3) html = renderPage3();
+      else if (currentPage === 4) html = renderPage4();
+      else if (currentPage === 5) html = renderPage5();
+      else if (currentPage === 6) html = renderPage6();
+      else html = renderPage7();
+
+      viewport.innerHTML = html;
+      applyOfficialLogos();
+
+      /* Actualizar indicadores de navegación */
+      const pill = document.getElementById('page-pill');
+      if (pill) pill.textContent = `${currentPage} / ${TOTAL_PAGES}`;
+
+      const progress = document.getElementById('top-progress');
+      if (progress) progress.style.width = `${(currentPage / TOTAL_PAGES) * 100}%`;
+
+      const prevBtn = document.getElementById('btn-prev');
+      if (prevBtn) prevBtn.disabled = currentPage === 1;
+
+      const nextLabel = document.getElementById('next-label');
+      if (nextLabel) nextLabel.textContent = currentPage === TOTAL_PAGES ? 'Volver al Inicio' : 'Siguiente';
+
+      /* Puntos de paginación */
+      const dotsWrap = document.getElementById('page-dots');
+      if (dotsWrap) {
+        dotsWrap.innerHTML = PAGES_META.map((p) => `
+          <button
+            type="button"
+            class="page-dot ${p.num === currentPage ? 'active' : ''}"
+            onclick="goToPage(${p.num})"
+            title="${p.label}"
+            aria-label="${p.label}"
+          ></button>
+        `).join('');
+      }
+
+      /* Lista del cajón índice */
+      const drawerList = document.getElementById('drawer-list');
+      if (drawerList) {
+        drawerList.innerHTML = PAGES_META.map((p) => `
+          <button
+            type="button"
+            class="drawer-item ${p.num === currentPage ? 'active' : ''}"
+            onclick="goToPage(${p.num})"
+          >
+            <span>${p.icon}</span>
+            <span>${p.label}</span>
           </button>
-          ${currentIdx < STEP_ORDER.length - 1 ? `
-            <button type="button" class="btn-nav-step primary"
-              onclick="selectStep('${STEP_ORDER[currentIdx + 1]}')">
-              Siguiente paso (${STEP_LABELS[STEP_ORDER[currentIdx + 1]]}) →
-            </button>
-          ` : `
-            <button type="button" class="btn-nav-step primary"
-              onclick="selectWeek(${state.week < 3 ? state.week + 1 : 1})">
-              ${state.week === 1 ? "Continuar a Semana 2 →" : "Ver Semana 3 (Licencia) 🔒"}
-            </button>
-          `}
-        </div>
-      ` : ""}
-    </div>
-  `;
-}
+        `).join('');
+      }
 
-document.addEventListener("DOMContentLoaded", renderApp);
+      startLabTimers();
+    }
 
-</script>
+    /* =========================================================================
+       NAVEGACIÓN POR TECLADO Y GESTOS TÁCTILES (SWIPE MÓVIL / TABLET)
+       ========================================================================= */
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') nextPage();
+      else if (e.key === 'ArrowLeft') prevPage();
+      else if (e.key === 'Escape') {
+        const drawer = document.getElementById('index-drawer');
+        if (drawer && drawer.classList.contains('open')) drawer.classList.remove('open');
+      }
+    });
+
+    (function initTouchSwipe() {
+      const area = document.getElementById('swipe-area');
+      if (!area) return;
+      let startX = 0;
+      let startY = 0;
+
+      area.addEventListener('touchstart', (e) => {
+        if (!e.touches || e.touches.length !== 1) return;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      }, { passive: true });
+
+      area.addEventListener('touchend', (e) => {
+        if (!e.changedTouches || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 58 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) nextPage();
+          else prevPage();
+        }
+      }, { passive: true });
+    })();
+
+    /* =========================================================================
+       CANVAS DE CIRCUITOS PCB LIGERO Y OPTIMIZADO (SE PAUSA EN SEGUNDO PLANO)
+       ========================================================================= */
+    function initPcbCanvas() {
+      const canvas = document.getElementById('pcb-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      let width = 0;
+      let height = 0;
+      let nodes = [];
+      let rafId = null;
+
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        const count = width < 640 ? 14 : 26;
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          r: 2 + Math.random() * 2
+        }));
+      }
+
+      function drawFrame() {
+        if (document.hidden) {
+          rafId = requestAnimationFrame(drawFrame);
+          return;
+        }
+        ctx.clearRect(0, 0, width, height);
+        const lineColor = isDark ? 'rgba(0, 229, 255, 0.14)' : 'rgba(13, 43, 107, 0.08)';
+        const dotColor = isDark ? 'rgba(255, 214, 10, 0.28)' : 'rgba(255, 133, 0, 0.22)';
+
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx;
+          a.y += a.vy;
+          if (a.x < 0 || a.x > width) a.vx *= -1;
+          if (a.y < 0 || a.y > height) a.vy *= -1;
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dist = Math.hypot(a.x - b.x, a.y - b.y);
+            if (dist < 150) {
+              ctx.strokeStyle = lineColor;
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.stroke();
+            }
+          }
+
+          ctx.fillStyle = dotColor;
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        rafId = requestAnimationFrame(drawFrame);
+      }
+
+      window.addEventListener('resize', resize, { passive: true });
+      resize();
+      if (rafId) cancelAnimationFrame(rafId);
+      drawFrame();
+    }
+
+    /* =========================================================================
+       EMPAQUETADO PWA OFFLINE (MANIFEST DINÁMICO, CACHE API E INSTALACIÓN)
+       ========================================================================= */
+    function renderLogoPngDataUrl(size) {
+      return new Promise((resolve) => {
+        const img = new Image();
+        img.onload = () => {
+          try {
+            const c = document.createElement('canvas');
+            c.width = size;
+            c.height = size;
+            const ctx = c.getContext('2d');
+            ctx.drawImage(img, 0, 0, size, size);
+            resolve(c.toDataURL('image/png'));
+          } catch (e) {
+            resolve(TECH_KIDS_LOGO_DATA_URI);
+          }
+        };
+        img.onerror = () => resolve(TECH_KIDS_LOGO_DATA_URI);
+        img.src = TECH_KIDS_LOGO_DATA_URI;
+      });
+    }
+
+    function updateNetworkBadge() {
+      const chip = document.getElementById('pwa-status-chip');
+      if (!chip) return;
+      if (navigator.onLine) {
+        chip.className = 'footer-chip cyan';
+        chip.textContent = '⚡ PWA Offline Lista';
+      } else {
+        chip.className = 'footer-chip offline-active';
+        chip.textContent = '📴 Sin Internet • 100% Operativo';
+      }
+    }
+
+    async function initPwaSupport() {
+      const iconLink = document.getElementById('pwa-icon');
+      const appleIconLink = document.getElementById('pwa-apple-icon');
+      const manifestLink = document.getElementById('pwa-manifest');
+
+      if (iconLink) iconLink.href = TECH_KIDS_LOGO_DATA_URI;
+
+      const [png192, png512] = await Promise.all([
+        renderLogoPngDataUrl(192),
+        renderLogoPngDataUrl(512)
+      ]);
+
+      if (appleIconLink) appleIconLink.href = png192;
+
+      const manifestData = {
+        name: 'Tech Kids 2026–2027 — Libro Web Interactivo',
+        short_name: 'Tech Kids',
+        description: 'Libro Web Interactivo de Robótica, Programación e IA con Micro:bit y Arduino UNO por El Profe Carlos.',
+        start_url: './',
+        scope: './',
+        display: 'standalone',
+        orientation: 'any',
+        background_color: '#071A40',
+        theme_color: '#071A40',
+        lang: 'es-CO',
+        icons: [
+          { src: png192, sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
+          { src: png512, sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+        ]
+      };
+
+      try {
+        const blob = new Blob([JSON.stringify(manifestData)], { type: 'application/manifest+json' });
+        if (manifestLink) manifestLink.href = URL.createObjectURL(blob);
+      } catch (e) {}
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        const installBtn = document.getElementById('btn-install-pwa');
+        if (installBtn) installBtn.style.display = 'inline-flex';
+      });
+
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        const installBtn = document.getElementById('btn-install-pwa');
+        if (installBtn) installBtn.style.display = 'none';
+        playWin();
+        burstConfetti(window.innerWidth / 2, 80);
+      });
+
+      window.addEventListener('online', updateNetworkBadge);
+      window.addEventListener('offline', updateNetworkBadge);
+      updateNetworkBadge();
+
+      if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+        if ('caches' in window) {
+          caches.open('techkids-libro-pwa-v1').then((cache) => {
+            cache.addAll(['./']).catch(() => {});
+          }).catch(() => {});
+        }
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        }
+      }
+    }
+
+    async function triggerPwaInstall() {
+      if (!deferredInstallPrompt) return;
+      playPop();
+      deferredInstallPrompt.prompt();
+      try {
+        await deferredInstallPrompt.userChoice;
+      } catch (e) {}
+      deferredInstallPrompt = null;
+      const installBtn = document.getElementById('btn-install-pwa');
+      if (installBtn) installBtn.style.display = 'none';
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+      document.getElementById('theme-label').textContent = isDark ? 'Día' : 'Noche';
+      applyOfficialLogos();
+      renderBook();
+      initPcbCanvas();
+      initPwaSupport();
+    });
+  </script>
 </body>
 </html>
