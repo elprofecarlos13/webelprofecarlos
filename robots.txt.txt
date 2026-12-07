@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elprofecarlos13.github.io/webelprofecarlos/sitemap.xml
