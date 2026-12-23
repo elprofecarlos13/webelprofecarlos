@@ -1,0 +1,31 @@
+{
+  "sitio": "El Profe Carlos",
+  "url": "https://elprofecarlos13.github.io/webelprofecarlos/",
+  "actualizado": "2026-12-23",
+  "proyectos": [
+    {
+      "id": "podcast-tech-kids",
+      "titulo": "Podcast Tech Kids con El Profe Carlos",
+      "categoria": "audio",
+      "descripcion": "Ciencia, robótica, IA y tecnología para niños y familias en Spotify.",
+      "url": "https://open.spotify.com/show/2KAMdusOvnC7iX1RjUKZWB",
+      "estado": "publicado"
+    },
+    {
+      "id": "banco-robotica",
+      "titulo": "Banco de Proyectos de Robótica (Tech Kids / ANA)",
+      "categoria": "robotica",
+      "descripcion": "Proyectos prácticos en Scratch, micro:bit, Arduino, HTML, JS y Python.",
+      "url": "techkids/index.html",
+      "estado": "en-desarrollo"
+    },
+    {
+      "id": "recursos-google-sites",
+      "titulo": "Juegos y Recursos Educativos (Respaldo)",
+      "categoria": "recursos",
+      "descripcion": "Colección de guías y juegos mientras se migran por completo a GitHub.",
+      "url": "https://sites.google.com/view/elprofecarlos1/recursos-educativos?authuser=0",
+      "estado": "respaldo"
+    }
+  ]
+}
