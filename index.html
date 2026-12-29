@@ -104,270 +104,6 @@
   ]
 }
 </script>
-
-<!-- Estilos encapsulados para Tech Kids, Submenú animado, Botón Robot y Spotify -->
-<style>
-  /* Botón móvil con icono de robot */
-  .hamburger {
-    display: none;
-    background: rgba(77, 163, 255, 0.12);
-    border: 1.5px solid rgba(77, 163, 255, 0.45);
-    border-radius: 10px;
-    padding: 6px 8px;
-    cursor: pointer;
-    color: #4da3ff;
-    align-items: center;
-    justify-content: center;
-    transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
-  }
-  .hamburger:hover,
-  .hamburger[aria-expanded="true"] {
-    background: rgba(255, 107, 26, 0.2);
-    border-color: #ff6b1a;
-    color: #ff9c66;
-    transform: scale(1.06);
-  }
-  .hamburger svg {
-    display: block;
-    width: 26px;
-    height: 26px;
-  }
-
-  /* Submenú animado bajo "Proyectos" */
-  .menu .has-submenu {
-    position: relative;
-  }
-  .submenu-toggle {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    cursor: pointer;
-  }
-  .submenu-caret {
-    display: inline-block;
-    font-size: 0.72em;
-    transition: transform 0.25s ease;
-  }
-  .has-submenu:hover > .submenu-toggle .submenu-caret,
-  .has-submenu.open > .submenu-toggle .submenu-caret {
-    transform: rotate(180deg);
-  }
-  .submenu {
-    list-style: none;
-    margin: 0;
-    padding: 0.5rem;
-    position: absolute;
-    top: calc(100% + 8px);
-    left: 0;
-    min-width: 220px;
-    background: rgba(7, 22, 51, 0.96);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(77, 163, 255, 0.35);
-    border-radius: 14px;
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-10px);
-    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
-    z-index: 999;
-  }
-  .has-submenu:hover > .submenu,
-  .has-submenu:focus-within > .submenu,
-  .has-submenu.open > .submenu {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-  .submenu li {
-    margin: 0;
-  }
-  .submenu li a {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 0.6rem 0.85rem;
-    border-radius: 9px;
-    font-size: 0.92rem;
-    color: #e2e8f0;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: background 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
-  }
-  .submenu li a:hover {
-    background: rgba(77, 163, 255, 0.16);
-    color: #ffffff;
-    padding-left: 1.05rem;
-  }
-
-  /* Contenedor responsivo de Spotify dentro de #radio */
-  .spotify-embed-wrap {
-    margin-top: 1.5rem;
-    width: 100%;
-    max-width: 680px;
-    margin-left: auto;
-    margin-right: auto;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-    border: 1px solid rgba(77, 163, 255, 0.25);
-  }
-  .spotify-embed-wrap iframe {
-    display: block;
-    width: 100%;
-    height: 352px;
-    border: 0;
-    border-radius: 12px;
-  }
-
-  /* Bloque compartir integrado en el footer */
-  .footer-share {
-    margin-top: 1.25rem;
-    padding-top: 1rem;
-    border-top: 1px solid rgba(77, 163, 255, 0.2);
-    font-size: 0.92rem;
-  }
-  .footer-share a {
-    color: #4da3ff;
-    text-decoration: none;
-    font-weight: 700;
-    margin: 0 0.45rem;
-  }
-  .footer-share a:hover {
-    color: #ff9c66;
-  }
-
-  @media (max-width: 860px) {
-    .hamburger {
-      display: inline-flex;
-    }
-    .submenu {
-      position: static;
-      min-width: 100%;
-      box-shadow: none;
-      background: rgba(4, 17, 31, 0.65);
-      margin-top: 0.4rem;
-      display: none;
-      opacity: 1;
-      visibility: visible;
-      transform: none;
-    }
-    .has-submenu.open > .submenu {
-      display: block;
-      animation: submenuDrop 0.25s ease forwards;
-    }
-    @keyframes submenuDrop {
-      from { opacity: 0; transform: translateY(-6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  }
-
-  /* Estilos encapsulados exclusivamente para el bloque Ecosistema Tech Kids */
-  .tk-banner-section {
-    padding: 4.5rem 6%;
-    background: linear-gradient(135deg, #071633 0%, #0d2654 55%, #133b7c 100%);
-    color: #ffffff;
-    border-top: 1px solid rgba(77, 163, 255, 0.25);
-    border-bottom: 1px solid rgba(77, 163, 255, 0.25);
-  }
-  .tk-wrap {
-    max-width: 1140px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.25fr 0.95fr;
-    gap: 2.5rem;
-    align-items: center;
-  }
-  .tk-pill {
-    display: inline-block;
-    background: rgba(255, 107, 26, 0.18);
-    border: 1px solid #ff6b1a;
-    color: #ff9c66;
-    font-weight: 800;
-    font-size: 0.82rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 0.35rem 0.9rem;
-    border-radius: 999px;
-    margin-bottom: 0.9rem;
-  }
-  .tk-heading {
-    font-family: 'Orbitron', sans-serif;
-    font-size: clamp(1.7rem, 3vw, 2.35rem);
-    line-height: 1.2;
-    margin-bottom: 1rem;
-    color: #ffffff;
-  }
-  .tk-heading span {
-    color: #ff6b1a;
-  }
-  .tk-lead {
-    color: #dbeafe;
-    font-size: 1.03rem;
-    line-height: 1.65;
-    margin-bottom: 1.25rem;
-  }
-  .tk-features {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 1.6rem 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.75rem 1rem;
-  }
-  .tk-features li {
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(77, 163, 255, 0.22);
-    border-radius: 10px;
-    padding: 0.65rem 0.85rem;
-    font-size: 0.92rem;
-    color: #f1f5f9;
-  }
-  .tk-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.85rem;
-  }
-  .tk-card-box {
-    background: rgba(4, 17, 31, 0.75);
-    border: 1px solid rgba(77, 163, 255, 0.35);
-    border-radius: 18px;
-    padding: 1.75rem;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
-  }
-  .tk-card-box h3 {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1.15rem;
-    color: #4da3ff;
-    margin-bottom: 0.75rem;
-  }
-  .tk-card-box p {
-    font-size: 0.94rem;
-    color: #cbd5e1;
-    line-height: 1.55;
-    margin-bottom: 1rem;
-  }
-  .tk-badge-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-  .tk-chip {
-    background: #102a56;
-    color: #93c5fd;
-    font-size: 0.8rem;
-    font-weight: 700;
-    padding: 0.3rem 0.7rem;
-    border-radius: 6px;
-  }
-  @media (max-width: 860px) {
-    .tk-wrap {
-      grid-template-columns: 1fr;
-    }
-    .tk-features {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
 </head>
 <body>
 
@@ -393,9 +129,11 @@
         Proyectos <span class="submenu-caret" aria-hidden="true">▾</span>
       </a>
       <ul class="submenu" id="proyectos-submenu">
+        <li><a href="#libros">📚 Libros</a></li>
+        <li><a href="#juegos">🎮 Juegos</a></li>
+        <li><a href="#aplicaciones">📱 Aplicaciones</a></li>
         <li><a href="#radio">🎙️ Podcast &amp; Radio</a></li>
         <li><a href="#techkids">🛠️ Banco de Proyectos</a></li>
-        <li><a href="https://sites.google.com/view/elprofecarlos1/recursos-educativos?authuser=0" target="_blank" rel="noopener noreferrer">🎮 Juegos &amp; Recursos</a></li>
         <li><a href="#areas">💻 Apps &amp; Servicios</a></li>
       </ul>
     </li>
@@ -711,6 +449,73 @@
   </div>
 </section>
 
+<!-- LIBROS (SECCIÓN ADITIVA) -->
+<section id="libros" class="addon-section">
+  <p class="lbl">Biblioteca Digital</p>
+  <h2 class="stitle">Mis <span>Libros</span></h2>
+  <div class="div"></div>
+  <div class="libros-grid">
+    <article class="libro-card">
+      <div class="libro-ico">📘</div>
+      <h3>Guía de Robótica Educativa</h3>
+      <p>Fundamentos prácticos de electrónica, sensores y programación paso a paso para estudiantes y docentes.</p>
+      <a href="#REEMPLAZAR_URL_LIBRO_1" target="_blank" rel="noopener noreferrer" class="btn-p">Abrir PDF</a>
+    </article>
+    <article class="libro-card">
+      <div class="libro-ico">📙</div>
+      <h3>Arduino UNO para el Aula</h3>
+      <p>Proyectos guiados con código comentado, esquemas de conexión y retos de aprendizaje colaborativo.</p>
+      <a href="#REEMPLAZAR_URL_LIBRO_2" target="_blank" rel="noopener noreferrer" class="btn-p">Abrir PDF</a>
+    </article>
+    <article class="libro-card">
+      <div class="libro-ico">📗</div>
+      <h3>Inteligencia Artificial Escolar</h3>
+      <p>Actividades didácticas para integrar el pensamiento computacional y la IA de forma segura y creativa.</p>
+      <a href="#REEMPLAZAR_URL_LIBRO_3" target="_blank" rel="noopener noreferrer" class="btn-p">Abrir PDF</a>
+    </article>
+  </div>
+</section>
+
+<!-- JUEGOS (SECCIÓN ADITIVA) -->
+<section id="juegos" class="addon-section addon-alt">
+  <p class="lbl">Aprende Jugando</p>
+  <h2 class="stitle">Zona de <span>Juegos</span></h2>
+  <div class="div"></div>
+  <div class="juegos-toolbar" id="juegosToolbar">
+    <button type="button" class="juego-btn active" data-url="#REEMPLAZAR_URL_JUEGO_1" data-title="Juego 1">🎮 Juego 1</button>
+    <button type="button" class="juego-btn" data-url="#REEMPLAZAR_URL_JUEGO_2" data-title="Juego 2">🧩 Juego 2</button>
+    <button type="button" class="juego-btn" data-url="#REEMPLAZAR_URL_JUEGO_3" data-title="Juego 3">⚡ Juego 3</button>
+    <button type="button" class="juego-btn" data-url="#REEMPLAZAR_URL_JUEGO_4" data-title="Juego 4">🤖 Juego 4</button>
+    <button type="button" class="juego-btn" data-url="#REEMPLAZAR_URL_JUEGO_5" data-title="Juego 5">🚀 Juego 5</button>
+    <button type="button" class="juego-btn" data-url="#REEMPLAZAR_URL_JUEGO_6" data-title="Juego 6">🎯 Juego 6</button>
+  </div>
+  <div class="juego-stage">
+    <div class="juego-status" id="juegoStatus">Cargando Juego 1...</div>
+    <iframe id="juegoFrame" src="" title="Visor de juego educativo" loading="lazy" allowfullscreen></iframe>
+    <div class="juego-fallback">
+      <span>¿No carga en el visor?</span>
+      <a id="juegoExternalLink" href="#REEMPLAZAR_URL_JUEGO_1" target="_blank" rel="noopener noreferrer" class="btn-s">Abrir en pestaña nueva ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- APLICACIONES (SECCIÓN ADITIVA) -->
+<section id="aplicaciones" class="addon-section">
+  <p class="lbl">Herramientas Propias</p>
+  <h2 class="stitle">Mis <span>Aplicaciones</span></h2>
+  <div class="div"></div>
+  <div class="apps-grid">
+    <article class="app-card">
+      <div class="app-ico">📱</div>
+      <div class="app-body">
+        <h3>CLASS-OK</h3>
+        <p>Aplicación educativa diseñada para facilitar la gestión de aula, seguimiento de actividades y acompañamiento estudiantil.</p>
+        <a href="#REEMPLAZAR_URL_CLASS_OK" target="_blank" rel="noopener noreferrer" class="btn-p">Explorar CLASS-OK</a>
+      </div>
+    </article>
+  </div>
+</section>
+
 <!-- RADIO Y PODCAST -->
 <section id="radio">
   <p class="lbl">En el aire</p>
@@ -810,38 +615,5 @@
 <a href="https://wa.me/573016779909?text=Hola%20Profe%20Carlos,%20vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp">WhatsApp</a>
 
 <script src="script.js"></script>
-<script>
-  // Control seguro del menú móvil (robot), submenú animado de Proyectos y cierre con Escape
-  (function () {
-    const toggle = document.getElementById('menu-toggle');
-    const menu = document.getElementById('main-menu');
-    const projItem = document.getElementById('proyectos-item');
-    const projToggle = document.getElementById('proyectos-toggle');
-
-    if (toggle && menu) {
-      toggle.addEventListener('click', function () {
-        const isOpen = menu.classList.contains('open') || menu.classList.contains('active');
-        toggle.setAttribute('aria-expanded', String(!isOpen));
-      });
-    }
-
-    if (projItem && projToggle) {
-      projToggle.addEventListener('click', function (e) {
-        if (window.innerWidth <= 860) {
-          e.preventDefault();
-          const open = projItem.classList.toggle('open');
-          projToggle.setAttribute('aria-expanded', String(open));
-        }
-      });
-    }
-
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && projItem) {
-        projItem.classList.remove('open');
-        if (projToggle) projToggle.setAttribute('aria-expanded', 'false');
-      }
-    });
-  })();
-</script>
 </body>
 </html>

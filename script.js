@@ -30,7 +30,6 @@ const EYE_R = { bx: 178, by: 122, maxMove: 5 };
 
 function movePupil(pupilEl, irisEl, shineEl, eyeBase, svgRect, mouseX, mouseY) {
   const svgW = 280, svgH = 460;
-  // Convertir mouse a coordenadas SVG
   const mx = ((mouseX - svgRect.left) / svgRect.width)  * svgW;
   const my = ((mouseY - svgRect.top)  / svgRect.height) * svgH;
 
@@ -71,7 +70,6 @@ function setExpression(type) {
     eyeLIris.setAttribute('fill', '#4da3ff');
     eyeRIris.setAttribute('fill', '#4da3ff');
   } else {
-    // neutral
     mouth.setAttribute('d', 'M104 164 Q140 176 176 164');
     browL.setAttribute('d', 'M78 97 Q102 90 124 97');
     browR.setAttribute('d', 'M154 97 Q178 90 200 97');
@@ -109,13 +107,13 @@ function showBubble(text) {
 }
 
 document.addEventListener('mousemove', (e) => {
+  if (!roboSvg) return;
   const rect = roboSvg.getBoundingClientRect();
   if (!rect.width) return;
 
   movePupil(eyeLPupil, eyeLIris, eyeLShine, EYE_L, rect, e.clientX, e.clientY);
   movePupil(eyeRPupil, eyeRIris, eyeRShine, EYE_R, rect, e.clientX, e.clientY);
 
-  // Distancia al centro del robot
   const robotCX = rect.left + rect.width / 2;
   const robotCY = rect.top  + rect.height / 2;
   const dist = Math.sqrt((e.clientX - robotCX)**2 + (e.clientY - robotCY)**2);
@@ -143,7 +141,7 @@ document.addEventListener('mousemove', (e) => {
 function blink() {
   const eyeLW = document.getElementById('eyeL_white');
   const eyeRW = document.getElementById('eyeR_white');
-  // Escalar ojos verticalmente a 0 y volver
+  if (!eyeLW || !eyeRW) return;
   [eyeLW, eyeLIris, eyeLPupil, eyeLShine, eyeRW, eyeRIris, eyeRPupil, eyeRShine].forEach(el => {
     el.style.transition = 'transform 0.08s';
     el.style.transformBox = 'fill-box';
@@ -173,7 +171,7 @@ galItems.forEach((item, i) => {
   const img = item.querySelector('img');
   galImgs.push(img ? img.src : null);
   item.addEventListener('click', () => {
-    if (!galImgs[i]) return; // no hay foto aún
+    if (!galImgs[i]) return;
     currentIdx = i;
     openLb(i);
   });
@@ -185,47 +183,114 @@ function openLb(i) {
   lightbox.classList.add('open');
 }
 function closeLb() { lightbox.classList.remove('open'); }
-lbClose.addEventListener('click', closeLb);
-lightbox.addEventListener('click', (e) => { if(e.target === lightbox) closeLb(); });
-lbPrev.addEventListener('click', () => { currentIdx = (currentIdx - 1 + galImgs.length) % galImgs.length; openLb(currentIdx); });
-lbNext.addEventListener('click', () => { currentIdx = (currentIdx + 1) % galImgs.length; openLb(currentIdx); });
+if (lbClose) lbClose.addEventListener('click', closeLb);
+if (lightbox) lightbox.addEventListener('click', (e) => { if(e.target === lightbox) closeLb(); });
+if (lbPrev) lbPrev.addEventListener('click', () => { currentIdx = (currentIdx - 1 + galImgs.length) % galImgs.length; openLb(currentIdx); });
+if (lbNext) lbNext.addEventListener('click', () => { currentIdx = (currentIdx + 1) % galImgs.length; openLb(currentIdx); });
 document.addEventListener('keydown', (e) => {
-  if (!lightbox.classList.contains('open')) return;
+  if (!lightbox || !lightbox.classList.contains('open')) return;
   if (e.key === 'Escape') closeLb();
-  if (e.key === 'ArrowLeft') lbPrev.click();
-  if (e.key === 'ArrowRight') lbNext.click();
+  if (e.key === 'ArrowLeft' && lbPrev) lbPrev.click();
+  if (e.key === 'ArrowRight' && lbNext) lbNext.click();
 });
 
+// ── FADE IN AL HACER SCROLL ───────────────────────────────────
+document.querySelectorAll('section,.card,.gal-item').forEach(el => {
+  el.classList.add('fade-in');
+});
 
-document.querySelectorAll('section,.card,.gal-item').forEach(el=>{
-    el.classList.add('fade-in');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); }
   });
-  
-  const obs=new IntersectionObserver(entries=>{
-   entries.forEach(e=>{
-     if(e.isIntersecting){e.target.classList.add('visible');}
-   });
-  },{threshold:0.15});
-  
-  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+}, { threshold: 0.15 });
 
-  // menú hamburguesa
+document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+// ── MENÚ HAMBURGUESA Y SUBMENÚ ANIMADO ────────────────────────
 const menuToggle = document.getElementById('menu-toggle');
 const menu = document.querySelector('.menu');
 
-menuToggle.addEventListener('click', (e) => {
+if (menuToggle && menu) {
+  menuToggle.addEventListener('click', (e) => {
     e.stopPropagation();
-    menu.classList.toggle('active');
-});
+    const isActive = menu.classList.toggle('active');
+    menuToggle.setAttribute('aria-expanded', String(isActive));
+  });
 
-menu.querySelectorAll('a').forEach(link => {
+  menu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
-        menu.classList.remove('active');
+      if (link.id === 'proyectos-toggle' && window.innerWidth <= 986) return;
+      menu.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
     });
-});
+  });
 
-document.addEventListener('click', (e) => {
+  document.addEventListener('click', (e) => {
     if (!menu.contains(e.target) && !menuToggle.contains(e.target)) {
-        menu.classList.remove('active');
+      menu.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
     }
-});
+  });
+}
+
+(function () {
+  const projItem = document.getElementById('proyectos-item');
+  const projToggle = document.getElementById('proyectos-toggle');
+
+  if (projItem && projToggle) {
+    projToggle.addEventListener('click', (e) => {
+      if (window.innerWidth <= 986) {
+        e.preventDefault();
+        const isOpen = projItem.classList.toggle('open');
+        projToggle.setAttribute('aria-expanded', String(isOpen));
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && projItem) {
+      projItem.classList.remove('open');
+      if (projToggle) projToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+
+// ── SELECTOR DE JUEGOS ────────────────────────────────────────
+(function () {
+  const buttons = document.querySelectorAll('.juego-btn');
+  const frame = document.getElementById('juegoFrame');
+  const status = document.getElementById('juegoStatus');
+  const extLink = document.getElementById('juegoExternalLink');
+
+  if (!buttons.length || !frame) return;
+
+  function loadGame(btn) {
+    buttons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const url = btn.getAttribute('data-url') || '';
+    const title = btn.getAttribute('data-title') || 'Juego educativo';
+    if (status) status.textContent = `Cargando ${title}...`;
+    if (extLink) extLink.setAttribute('href', url);
+    if (url.startsWith('#REEMPLAZAR_')) {
+      frame.removeAttribute('src');
+      if (status) status.textContent = `${title} listo — reemplaza el enlace en data-url para activarlo.`;
+      return;
+    }
+    frame.src = url;
+  }
+
+  frame.addEventListener('load', () => {
+    const active = document.querySelector('.juego-btn.active');
+    const title = active ? active.getAttribute('data-title') : 'Juego';
+    if (status && frame.getAttribute('src')) {
+      status.textContent = `${title} cargado y listo para jugar`;
+    }
+  });
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => loadGame(btn));
+  });
+
+  loadGame(buttons[0]);
+})();

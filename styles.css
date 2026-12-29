@@ -198,6 +198,7 @@ nav ul a:hover {
   font-size: 0.92rem;
   box-shadow: 0 4px 20px rgba(255, 107, 26, 0.4);
   transition: transform 0.2s, box-shadow 0.2s;
+  display: inline-block;
 }
 .btn-p:hover {
   transform: translateY(-2px);
@@ -212,6 +213,7 @@ nav ul a:hover {
   font-weight: 700;
   font-size: 0.92rem;
   transition: all 0.2s;
+  display: inline-block;
 }
 .btn-s:hover {
   border-color: var(--azul-claro);
@@ -408,6 +410,105 @@ section {
   margin-top: 0.2rem;
 }
 
+/* ECOSISTEMA TECH KIDS */
+.tk-banner-section {
+  padding: 4.5rem 6%;
+  background: linear-gradient(135deg, #071633 0%, #0d2654 55%, #133b7c 100%);
+  color: #ffffff;
+  border-top: 1px solid rgba(77, 163, 255, 0.25);
+  border-bottom: 1px solid rgba(77, 163, 255, 0.25);
+}
+.tk-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.tk-pill {
+  display: inline-block;
+  background: rgba(255, 107, 26, 0.18);
+  border: 1px solid #ff6b1a;
+  color: #ff9c66;
+  font-weight: 800;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+}
+.tk-heading {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+.tk-heading span {
+  color: #ff6b1a;
+}
+.tk-lead {
+  color: #dbeafe;
+  font-size: 1.03rem;
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+.tk-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.6rem 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1rem;
+}
+.tk-features li {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(77, 163, 255, 0.22);
+  border-radius: 10px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.92rem;
+  color: #f1f5f9;
+}
+.tk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.tk-card-box {
+  background: rgba(4, 17, 31, 0.75);
+  border: 1px solid rgba(77, 163, 255, 0.35);
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+.tk-card-box h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.15rem;
+  color: #4da3ff;
+  margin-bottom: 0.75rem;
+}
+.tk-card-box p {
+  font-size: 0.94rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+.tk-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.tk-chip {
+  background: #102a56;
+  color: #93c5fd;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+}
+
 /* ÁREAS */
 #areas {
   background: var(--gris);
@@ -478,6 +579,8 @@ section {
   transition: all 0.25s;
   position: relative;
   overflow: hidden;
+  text-decoration: none;
+  color: inherit;
 }
 .rec-card::before {
   content: "";
@@ -512,6 +615,134 @@ section {
   font-size: 0.86rem;
   color: #557;
   line-height: 1.6;
+}
+
+/* SECCIONES ADITIVAS: LIBROS, JUEGOS, APLICACIONES */
+.addon-section {
+  background: var(--blanco);
+}
+.addon-alt {
+  background: var(--gris);
+}
+.libros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.libro-card {
+  background: white;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 4px 18px rgba(26, 58, 107, 0.08);
+  border-top: 4px solid var(--azul-med);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  transition: transform 0.25s ease;
+}
+.libro-card:hover {
+  transform: translateY(-5px);
+}
+.libro-ico {
+  font-size: 2.4rem;
+}
+.libro-card h3 {
+  font-family: "Orbitron", monospace;
+  font-size: 1rem;
+  color: var(--azul);
+}
+.libro-card p {
+  font-size: 0.92rem;
+  color: #446;
+  line-height: 1.6;
+  flex: 1;
+}
+.juegos-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.juego-btn {
+  padding: 0.65rem 1.25rem;
+  border-radius: 50px;
+  border: 2px solid var(--azul-med);
+  background: white;
+  color: var(--azul);
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.juego-btn:hover,
+.juego-btn.active {
+  background: var(--naranja);
+  border-color: var(--naranja);
+  color: white;
+}
+.juego-stage {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(26, 58, 107, 0.12);
+  border: 1px solid rgba(77, 163, 255, 0.25);
+}
+.juego-status {
+  padding: 0.75rem 1.25rem;
+  background: #0e2247;
+  color: var(--azul-claro);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.juego-stage iframe {
+  width: 100%;
+  height: 460px;
+  border: 0;
+  display: block;
+  background: #08172e;
+}
+.juego-fallback {
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  background: var(--blanco);
+  font-size: 0.88rem;
+  color: #446;
+}
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.app-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 6px 24px rgba(26, 58, 107, 0.09);
+  border-left: 5px solid var(--naranja);
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+.app-ico {
+  font-size: 2.6rem;
+  line-height: 1;
+}
+.app-body h3 {
+  font-family: "Orbitron", monospace;
+  font-size: 1.15rem;
+  color: var(--azul);
+  margin-bottom: 0.5rem;
+}
+.app-body p {
+  font-size: 0.94rem;
+  color: #446;
+  line-height: 1.65;
+  margin-bottom: 1.2rem;
 }
 
 /* RADIO */
@@ -911,24 +1142,34 @@ footer .foot-sub {
   opacity: 0.6;
 }
 
-@media(max-width:986px) {
-
+@media (max-width: 986px) {
+  .hamburger,
   .material-icons-outlined.hamburger {
-      display: inline-block;
-
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
   .menu {
-      position: absolute;
-      top: 82px;
-      right: 0;
-      background: rgba(26, 58, 107, 0.96);
-      flex-direction: column;
-      width: 200px;
-      display: none;
-      padding: 1rem;
+    position: absolute;
+    top: 82px;
+    right: 0;
+    background: rgba(26, 58, 107, 0.96);
+    flex-direction: column;
+    width: 220px;
+    display: none;
+    padding: 1rem;
   }
   .menu.active {
-      display: flex;
+    display: flex;
+  }
+}
+
+@media (max-width: 860px) {
+  .tk-wrap {
+    grid-template-columns: 1fr;
+  }
+  .tk-features {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -936,7 +1177,7 @@ footer .foot-sub {
   nav {
     padding: 0.75rem 1.5rem;
   }
-  nav ul {
+  nav ul:not(.menu) {
     display: none;
   }
   .hero-content {
@@ -1004,7 +1245,6 @@ footer .foot-sub {
   justify-content: center;
   align-items: center;
 }
-
 .back-top:hover {
   transform: translateY(-3px);
 }
@@ -1026,7 +1266,6 @@ footer .foot-sub {
   padding: 20px;
   font-size: 1.05rem;
 }
-
 .logo-nav {
   height: 50px;
   vertical-align: middle;
@@ -1065,5 +1304,159 @@ footer .foot-sub {
 @media (min-width: 769px) and (max-width: 1024px) {
   .gal-grid {
     grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* =========================================================
+   INTEGRACIÓN EL PROFE CARLOS: Botón Robot, Submenú y Spotify
+   ========================================================= */
+.hamburger {
+  display: none;
+  background: rgba(77, 163, 255, 0.14);
+  border: 1.5px solid rgba(255, 107, 26, 0.65);
+  border-radius: 10px;
+  padding: 6px 8px;
+  cursor: pointer;
+  color: var(--azul-claro);
+  align-items: center;
+  justify-content: center;
+  caret-color: transparent;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+.hamburger:hover,
+.hamburger[aria-expanded="true"] {
+  background: rgba(255, 107, 26, 0.22);
+  border-color: var(--naranja);
+  color: var(--naranja-claro);
+  transform: scale(1.06);
+}
+.hamburger svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+}
+
+.menu .has-submenu {
+  position: relative;
+}
+.submenu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.submenu-caret {
+  display: inline-block;
+  font-size: 0.75em;
+  transition: transform 0.25s ease;
+}
+.has-submenu:hover > .submenu-toggle .submenu-caret,
+.has-submenu.open > .submenu-toggle .submenu-caret {
+  transform: rotate(180deg);
+}
+.submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 230px;
+  background: rgba(7, 22, 51, 0.97);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(77, 163, 255, 0.35);
+  border-radius: 14px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.has-submenu:hover > .submenu,
+.has-submenu:focus-within > .submenu,
+.has-submenu.open > .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.submenu li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.6rem 0.85rem;
+  border-radius: 9px;
+  font-size: 0.84rem;
+  color: rgba(245, 249, 255, 0.92);
+  text-decoration: none;
+  text-transform: none;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+.submenu li a:hover {
+  background: rgba(77, 163, 255, 0.18);
+  color: #ffffff;
+  padding-left: 1.05rem;
+}
+
+.spotify-embed-wrap {
+  margin-top: 1.5rem;
+  width: 100%;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(77, 163, 255, 0.25);
+}
+.spotify-embed-wrap iframe {
+  display: block;
+  width: 100%;
+  height: 352px;
+  border: 0;
+  border-radius: 12px;
+}
+
+.footer-share {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(77, 163, 255, 0.2);
+  font-size: 0.92rem;
+}
+.footer-share a {
+  color: var(--azul-claro);
+  text-decoration: none;
+  font-weight: 700;
+  margin: 0 0.45rem;
+}
+.footer-share a:hover {
+  color: var(--naranja-claro);
+}
+
+@media (max-width: 986px) {
+  .menu .submenu {
+    position: static;
+    min-width: 100%;
+    box-shadow: none;
+    background: rgba(4, 17, 31, 0.65);
+    margin-top: 0.35rem;
+    display: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    padding: 0.35rem;
+  }
+  .menu .has-submenu.open > .submenu {
+    display: flex;
+    animation: submenuDrop 0.25s ease forwards;
+  }
+  @keyframes submenuDrop {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
   }
 }
