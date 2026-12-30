@@ -1439,6 +1439,20 @@ footer .foot-sub {
 }
 
 @media (max-width: 986px) {
+  nav .hamburger {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+  nav .menu {
+    top: 100%;
+    width: min(270px, 100%);
+    max-height: calc(100vh - 82px);
+    overflow-y: auto;
+    flex-wrap: nowrap;
+  }
+  nav .menu .submenu {
+    flex-wrap: nowrap;
+  }
   .menu .submenu {
     position: static;
     min-width: 100%;
